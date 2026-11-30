@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "November 25, 2026",
+ "updated": "November 29, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -113,9 +113,9 @@
      "badge": "Near their lowest price",
      "url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=wesellfab01-20",
      "cta": "Check price on Amazon",
-     "summary": "Apple's flagship earbuds, with stronger noise canceling than AirPods Pro 2 and heart-rate sensing for workouts.",
+     "summary": "Apple's flagship earbuds, with heart-rate sensing for workouts and up to 4x the noise canceling of the original AirPods Pro.",
      "specs": [
-      "Apple says up to 2x the noise canceling of AirPods Pro 2",
+      "Apple says up to 4x the noise canceling of the original AirPods Pro",
       "Heart-rate sensing during workouts",
       "IP57 sweat and water resistance"
      ],
@@ -136,7 +136,8 @@
      ],
      "good_for": "Racing and flight sims, and work setups that need a lot of side-by-side space.",
      "watch_for": "You need a strong graphics card to drive it, and a deep desk.",
-     "icon": "monitor"
+     "icon": "monitor",
+     "video": "https://youtube.com/shorts/oYc2ZsPb_PU"
     },
     {
      "name": "Sony 65\" BRAVIA 8 II QD-OLED TV (K-65XR80M2)",
@@ -166,7 +167,8 @@
      ],
      "good_for": "PC gamers with right hands and a palm or claw grip.",
      "watch_for": "Right-handed only. Some versions don't include the faster HyperPolling dongle.",
-     "icon": "mouse"
+     "icon": "mouse",
+     "video": "https://youtube.com/shorts/W7aYiZl5vnk"
     },
     {
      "name": "Beats Studio Pro Wireless Headphones",
@@ -318,7 +320,8 @@
      "watch_for": "Controllers are sold separately.",
      "url": "https://www.amazon.com/dp/B08FC6Y4VG?tag=wesellfab01-20",
      "asin": "B08FC6Y4VG",
-     "icon": "gamepad"
+     "icon": "gamepad",
+     "video": "https://youtube.com/shorts/SFf7xW88r1U"
     }
    ]
   },
@@ -878,6 +881,94 @@
      ]
     ]
    }
+  },
+  {
+   "slug": "razer-deathadder-v4-pro",
+   "title": "Razer DeathAdder V4 Pro: A 56 g Mouse for Long Matches",
+   "short": "DeathAdder V4 Pro",
+   "intro": "The DeathAdder V4 Pro is Razer's lighter, faster follow-up to the V3 Pro: about 56 grams, a Focus Pro 45K sensor and up to 150 hours of battery. Here's what that means and the catch.",
+   "what_to_look_for": [
+    "It's a right-handed shape. Left-handed players should look elsewhere.",
+    "Razer's 150-hour battery figure is at 1,000 Hz polling with the latest firmware. Higher polling rates drain it faster.",
+    "The 56 g weight doesn't include the cable."
+   ],
+   "products": [
+    {
+     "name": "Razer DeathAdder V4 Pro Wireless Gaming Mouse",
+     "badge": "Light for long matches",
+     "url": "https://www.amazon.com/dp/B0F3QCXL82?tag=wesellfab01-20",
+     "asin": "B0F3QCXL82",
+     "summary": "A right-handed wireless mouse that weighs about 56 grams, with Razer's Focus Pro 45K optical sensor and up to 150 hours of battery.",
+     "specs": [
+      "About 56 g (excluding cable)",
+      "Focus Pro 45K optical sensor",
+      "Up to 8,000 Hz polling",
+      "Up to 150 hours per charge at 1,000 Hz (latest firmware)"
+     ],
+     "good_for": "Right-handed PC players who want a light wireless mouse for long sessions.",
+     "watch_for": "Right-handed only. The 150-hour battery figure needs the latest firmware and 1,000 Hz polling.",
+     "icon": "mouse",
+     "video": "https://youtube.com/shorts/WxGji5kgtW8"
+    }
+   ]
+  },
+  {
+   "slug": "gta-6-ps5-code-in-box",
+   "title": "GTA 6 on PS5: What the Code-in-Box Edition Actually Is",
+   "short": "GTA 6 PS5",
+   "intro": "The PS5 version of Grand Theft Auto VI sold as \"Code in Box\" is a digital download code in a box, not a disc. Read the box before you buy.",
+   "what_to_look_for": [
+    "\"Code in Box\" means there's no game disc inside, only a download code.",
+    "Check that the listing says PlayStation 5, not Xbox.",
+    "Check which edition you're buying. Standard and Ultimate are sold separately."
+   ],
+   "products": [
+    {
+     "name": "Grand Theft Auto VI, PlayStation 5 (Code in Box)",
+     "badge": "Read the box first",
+     "url": "https://www.amazon.com/dp/B0H6K928WL?tag=wesellfab01-20",
+     "asin": "B0H6K928WL",
+     "summary": "The PS5 edition of GTA 6 sold as a download code in a box. There's no disc inside.",
+     "specs": [
+      "Digital download code in the box",
+      "No game disc",
+      "PlayStation 5",
+      "Released November 19, 2026"
+     ],
+     "good_for": "PS5 owners who want a boxed copy to give as a gift and don't need a disc.",
+     "watch_for": "There's no disc inside, only a code. Confirm the listing says PS5 before you buy.",
+     "icon": "gamepad"
+    }
+   ]
+  },
+  {
+   "slug": "gta-6-xbox-ultimate-edition",
+   "title": "GTA 6 Ultimate Edition on Xbox Series X|S: What You Get",
+   "short": "GTA 6 Xbox Ultimate",
+   "intro": "Grand Theft Auto VI comes in more than one edition on Xbox. The Ultimate Edition is the base game plus the Ultimate Edition Upgrade, and this one is a digital download.",
+   "what_to_look_for": [
+    "Ultimate is the base game plus the Ultimate Edition Upgrade. Check the Xbox store for what the Upgrade includes.",
+    "This listing is a digital download for Xbox Series X and Series S. There's no disc.",
+    "If you only want the game, the Standard Edition is the cheaper choice."
+   ],
+   "products": [
+    {
+     "name": "Grand Theft Auto VI Ultimate Edition, Xbox Series X|S (Digital)",
+     "badge": "Know your edition",
+     "url": "https://www.amazon.com/dp/B0HR2BLTSN?tag=wesellfab01-20",
+     "asin": "B0HR2BLTSN",
+     "summary": "A digital download of GTA 6 for Xbox Series X and Series S: the base game plus the Ultimate Edition Upgrade.",
+     "specs": [
+      "Base game plus Ultimate Edition Upgrade",
+      "Digital download, no disc",
+      "Xbox Series X and Series S",
+      "Released November 19, 2026"
+     ],
+     "good_for": "Xbox Series X|S players who buy digital and want the Ultimate content.",
+     "watch_for": "Digital only. Check what the Ultimate Edition Upgrade includes on the Xbox store before you pay extra for it.",
+     "icon": "gamepad"
+    }
+   ]
   }
  ],
  "social": {
@@ -931,11 +1022,14 @@
   {
    "slug": "tech",
    "name": "Gaming & Tech",
-   "blurb": "Upgrades worth plugging in, from headsets to chargers.",
+   "blurb": "Upgrades worth plugging in, from gaming mice and monitors to GTA 6 editions.",
    "color": "#b388ff",
    "icon": "gamepad",
    "guides": [
-    "gta-6-launch-gear"
+    "gta-6-launch-gear",
+    "razer-deathadder-v4-pro",
+    "gta-6-ps5-code-in-box",
+    "gta-6-xbox-ultimate-edition"
    ]
   },
   {
