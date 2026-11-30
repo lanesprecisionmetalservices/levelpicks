@@ -173,11 +173,16 @@ def art(p, up, size=""):
     """Product art: the owner's photo if one is set, else a colored icon tile."""
     c = p["_cat"]["color"]
     stamp = ('<span class="stamp">' + icon("film") + 'Filmed hands-on</span>') if p.get("hands_on") else ""
-    if p.get("image"):
-        inner = f'<img src="{up}{e(p["image"])}" alt="{e(p["name"])}" loading="lazy">'
-    else:
-        inner = f'<span class="art-ring"></span>{icon(p.get("icon", "box"), "art-i")}'
-    return f'<div class="art {size}" style="--c:{c}">{inner}{stamp}</div>'
+    fallback = f'<span class="art-ring"></span>{icon(p.get("icon", "box"), "art-i")}'
+    src = up + p["image"] if p.get("image") else p.get("image_url")
+    photo = ""
+    caption = ""
+    if src:
+        photo = (f'<img class="product-photo" src="{e(src)}" alt="{e(p["name"])}" '
+                 'loading="lazy" decoding="async" onerror="this.hidden=true">')
+        if p.get("image_caption"):
+            caption = f'<span class="photo-caption">{e(p["image_caption"])}</span>'
+    return f'<div class="art {size}" style="--c:{c}">{fallback}{photo}{caption}{stamp}</div>'
 
 
 def buy_btn(p, cls="btn", short=False, where=""):
@@ -560,6 +565,8 @@ def product_page(p):
     up = "../../"
     g, c = p["_guide"], p["_cat"]
     specs = "".join(f"<li>{icon('check', 'i sm')}<span>{e(s)}</span></li>" for s in p["specs"])
+    source = (f'<a class="lnk" href="{e(p["source_url"])}">Source specifications</a>'
+              if p.get("source_url") else "")
     vid = ""
     yt = youtube_id(p.get("video"))
     if yt:
@@ -599,6 +606,7 @@ def product_page(p):
 <section class="sect block rv">
   <h2 class="sec">Key <em>specs</em></h2>
   <ul class="spec-list">{specs}</ul>
+  {source}
   <p class="hint show">From the manufacturer's and retailer's listings. Check the Amazon page for the exact model and today's price.</p>
 </section>
 <section class="sect block guide-link rv" style="--c:{c['color']}">
@@ -971,6 +979,7 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
   background:radial-gradient(circle at 50% 60%,color-mix(in srgb,var(--c) 30%,transparent),transparent 62%),linear-gradient(160deg,#121b31,#0a1020);border:1px solid color-mix(in srgb,var(--c) 22%,transparent)}
 .art::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(circle,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle,#000,transparent 75%)}
 .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art img.product-photo{background:#fff;object-fit:contain;padding:4%;box-sizing:border-box}.art img[hidden]{display:none}.photo-caption{position:absolute;bottom:6px;right:6px;padding:3px 8px;border-radius:6px;background:#101420;color:#fff;font-size:11px}
 .art-ring{position:absolute;width:56%;aspect-ratio:1;border-radius:50%;border:1px dashed color-mix(in srgb,var(--c) 45%,transparent);animation:spin 40s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .art-i{position:relative;width:38%;height:38%;stroke-width:1.2;filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c) 60%,transparent));transition:transform .5s var(--ease)}

@@ -30,7 +30,8 @@
      ],
      "good_for": "School, office work, streaming, and light esports games at 1080p.",
      "watch_for": "New AAA games need a graphics card. If you mainly want to game, look at the RTX 5060 pick below.",
-     "icon": "pc"
+     "icon": "pc",
+     "image_url": "https://m.media-amazon.com/images/I/818tbUMGfML._AC_SL1500_.jpg"
     },
     {
      "name": "CyberPowerPC Gamer Xtreme, RTX 5060, 16GB DDR5, 1TB SSD",
@@ -45,7 +46,8 @@
      ],
      "good_for": "1080p gaming on current titles, streaming, and a first gaming PC.",
      "watch_for": "8GB of video memory is the limit for the newest games at high settings. It's not a Ryzen.",
-     "icon": "pc"
+     "icon": "pc",
+     "image_url": "https://m.media-amazon.com/images/I/61uzvGuzPgL._AC_SL1200_.jpg"
     },
     {
      "name": "DeWalt 20V MAX Drill + Impact Driver Kit (DCK240C2)",
@@ -61,7 +63,8 @@
      "good_for": "Homeowners, first apartments, garage projects and anyone starting a DeWalt battery collection.",
      "watch_for": "The 1.3Ah batteries are small. Heavy users will want a bigger battery later.",
      "icon": "drill",
-     "featured": 5
+     "featured": 5,
+     "image_url": "https://m.media-amazon.com/images/I/81XPDrUh9sL._AC_SL1500_.jpg"
     },
     {
      "name": "DeWalt 12\" Double Bevel Sliding Miter Saw (DWS780)",
@@ -76,7 +79,8 @@
      ],
      "good_for": "Trim, framing, decks and anyone outgrowing a 10-inch chop saw.",
      "watch_for": "It weighs over 50 lb and needs a stand or a solid bench.",
-     "icon": "saw"
+     "icon": "saw",
+     "image_url": "https://m.media-amazon.com/images/I/81TEyIBP20L._AC_SL1500_.jpg"
     },
     {
      "name": "DeWalt 20V MAX Corded/Cordless Air Inflator (DCC020IB)",
@@ -91,7 +95,8 @@
      ],
      "good_for": "Anyone who already owns DeWalt 20V batteries: car tires, bikes, sports balls.",
      "watch_for": "Tool only. Battery, charger and the 110V AC adapter are sold separately.",
-     "icon": "gauge"
+     "icon": "gauge",
+     "image_url": "https://m.media-amazon.com/images/I/71cN2uWsNJL._AC_SL1500_.jpg"
     },
     {
      "name": "EcoFlow DELTA 3 Max Portable Power Station (2048Wh)",
@@ -106,7 +111,8 @@
      ],
      "good_for": "Storm season, power outages, RV and job-site power.",
      "watch_for": "About 45 lb. Run time depends on what you plug in.",
-     "icon": "battery"
+     "icon": "battery",
+     "image_url": "https://m.media-amazon.com/images/I/61XcQS5XuML._AC_SL1500_.jpg"
     },
     {
      "name": "Apple AirPods Pro 3",
@@ -121,7 +127,8 @@
      ],
      "good_for": "iPhone owners who want one pair for the gym, the commute and calls.",
      "watch_for": "The best features need an iPhone. Android users get the basics only.",
-     "icon": "earbuds"
+     "icon": "earbuds",
+     "image_url": "https://m.media-amazon.com/images/I/61solmQSSlL._AC_SL1500_.jpg"
     },
     {
      "name": "Samsung 49\" Odyssey OLED G9 (G91SD)",
@@ -137,7 +144,8 @@
      "good_for": "Racing and flight sims, and work setups that need a lot of side-by-side space.",
      "watch_for": "You need a strong graphics card to drive it, and a deep desk.",
      "icon": "monitor",
-     "video": "https://youtube.com/shorts/oYc2ZsPb_PU"
+     "video": "https://youtube.com/shorts/oYc2ZsPb_PU",
+     "image_url": "https://m.media-amazon.com/images/I/71s2+AY8C-L._AC_SL1500_.jpg"
     },
     {
      "name": "Sony 65\" BRAVIA 8 II QD-OLED TV (K-65XR80M2)",
@@ -152,7 +160,8 @@
      ],
      "good_for": "Movie nights and console gaming in a living room you can make dark.",
      "watch_for": "Even on sale, it's a big purchase. Compare it with a mini-LED TV if your room is very bright.",
-     "icon": "tv"
+     "icon": "tv",
+     "image_url": "https://m.media-amazon.com/images/I/71YjGD85AJL._AC_SL1500_.jpg"
     },
     {
      "name": "Razer DeathAdder V3 Pro Wireless Gaming Mouse",
@@ -168,7 +177,8 @@
      "good_for": "PC gamers with right hands and a palm or claw grip.",
      "watch_for": "Right-handed only. Some versions don't include the faster HyperPolling dongle.",
      "icon": "mouse",
-     "video": "https://youtube.com/shorts/W7aYiZl5vnk"
+     "video": "https://youtube.com/shorts/W7aYiZl5vnk",
+     "image_url": "https://m.media-amazon.com/images/I/71ohoFWDWYL._AC_SL1500_.jpg"
     },
     {
      "name": "Beats Studio Pro Wireless Headphones",
@@ -183,7 +193,8 @@
      ],
      "good_for": "Travel, the gym and anyone switching between iPhone and Android.",
      "watch_for": "No auto-pause when you take them off.",
-     "icon": "headphones"
+     "icon": "headphones",
+     "image_url": "https://m.media-amazon.com/images/I/51pggsQdaHL._AC_SL1500_.jpg"
     },
     {
      "name": "KitchenAid Artisan 5-Qt Tilt-Head Stand Mixer",
@@ -198,7 +209,8 @@
      ],
      "good_for": "Holiday baking, bread dough and anyone who cooks every weekend.",
      "watch_for": "Most attachments (pasta, grinder, ice cream) cost extra. Check the color before you order.",
-     "icon": "mixer"
+     "icon": "mixer",
+     "image_url": "https://m.media-amazon.com/images/I/71KiX7LRTML._AC_SL1500_.jpg"
     },
     {
      "name": "Dremel 4300 Rotary Tool Kit",
@@ -213,7 +225,8 @@
      ],
      "good_for": "Detail work, cleanup, small cuts and hobby projects.",
      "watch_for": "It's for detail work. It won't replace an angle grinder on heavy steel.",
-     "icon": "rotary"
+     "icon": "rotary",
+     "image_url": "https://m.media-amazon.com/images/I/51mMEAVou0L._AC_SL1000_.jpg"
     }
    ]
   },
@@ -242,7 +255,9 @@
      ],
      "good_for": "Anyone planning to shop Amazon's Black Friday Week (Nov 19–30) or Cyber Monday (Nov 30).",
      "watch_for": "It renews into a paid membership unless you cancel before the trial ends.",
-     "icon": "gift"
+     "icon": "gift",
+     "image_caption": "Prime membership · service image",
+     "image_url": "https://assets.aboutamazon.com/b0/6a/9ea8a89641838d43893800e7bd1c/prime-membership-benefits-hero-lm.jpg"
     }
    ]
   },
@@ -271,7 +286,9 @@
      ],
      "good_for": "Commutes, long shifts, road trips and anyone who'd rather listen than read.",
      "watch_for": "Prices and trial offers change. Check the sign-up page before you start.",
-     "icon": "headphones"
+     "icon": "headphones",
+     "image_caption": "Audible membership · service image",
+     "image_url": "https://m.media-amazon.com/images/G/01/Audible/en_US/images/Facebook_Placement_v1_OG_Tag.jpg"
     }
    ]
   },
@@ -303,7 +320,8 @@
      "watch_for": "It's wired stereo, not wireless or surround.",
      "url": "https://www.amazon.com/dp/B0BDHYF8YS?tag=wesellfab01-20",
      "asin": "B0BDHYF8YS",
-     "icon": "headphones"
+     "icon": "headphones",
+     "image_url": "https://m.media-amazon.com/images/I/51PgS3bqxmL._AC_SL1000_.jpg"
     },
     {
      "name": "Sony DualSense Charging Station",
@@ -321,7 +339,8 @@
      "url": "https://www.amazon.com/dp/B08FC6Y4VG?tag=wesellfab01-20",
      "asin": "B08FC6Y4VG",
      "icon": "gamepad",
-     "video": "https://youtube.com/shorts/SFf7xW88r1U"
+     "video": "https://youtube.com/shorts/SFf7xW88r1U",
+     "image_url": "https://m.media-amazon.com/images/I/51jLsY8Yx0L._SL1000_.jpg"
     }
    ]
   },
@@ -356,7 +375,8 @@
      "url": "https://www.amazon.com/dp/B015TKUPIC?tag=wesellfab01-20",
      "asin": "B015TKUPIC",
      "icon": "bolt",
-     "featured": 3
+     "featured": 3,
+     "image_url": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg"
     },
     {
      "name": "AstroAI L7 cordless tire inflator",
@@ -374,7 +394,8 @@
      "watch_for": "Not made for heavy-duty off-road, RV, truck or trailer tires.",
      "url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=wesellfab01-20",
      "asin": "B0CS3B7MD8",
-     "icon": "gauge"
+     "icon": "gauge",
+     "image_url": "https://m.media-amazon.com/images/I/71E8Cc-0ctL._AC_SL1500_.jpg"
     },
     {
      "name": "BlueDriver Bluetooth Pro OBDII scan tool",
@@ -393,7 +414,8 @@
      "url": "https://www.amazon.com/dp/B00652G4TS?tag=wesellfab01-20",
      "asin": "B00652G4TS",
      "icon": "scanner",
-     "featured": 6
+     "featured": 6,
+     "image_url": "https://m.media-amazon.com/images/I/71BlnDh-fPL._AC_SL1500_.jpg"
     },
     {
      "name": "QQBE Remote Control LED Spotlight",
@@ -412,7 +434,8 @@
       "IP65 rated, ABS housing"
      ],
      "good_for": "Trucks, UTVs and boats: roadside breakdowns, backing up a trailer at night, checking fence lines or scanning the water.",
-     "watch_for": "The lumen and range numbers are the seller's own. It runs only while it's plugged into the outlet, so it won't work as a hand-carry light away from the truck."
+     "watch_for": "The lumen and range numbers are the seller's own. It runs only while it's plugged into the outlet, so it won't work as a hand-carry light away from the truck.",
+     "image_url": "https://m.media-amazon.com/images/I/71IR8tA0UCL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -438,7 +461,9 @@
      ],
      "good_for": "Mechanics, woodworkers and anyone who drops screws.",
      "watch_for": "Keep it away from phones, watches and cards with magnetic strips.",
-     "icon": "magnet"
+     "icon": "magnet",
+     "image_caption": "Category example · models vary",
+     "image_url": "https://m.media-amazon.com/images/I/91v-qotxdLL._AC_UL320_.jpg"
     },
     {
      "name": "Telescoping magnetic pickup tool",
@@ -452,7 +477,9 @@
      ],
      "good_for": "Engine bays, under benches and tight spaces.",
      "watch_for": "Only picks up steel and iron, not aluminum, brass or stainless fasteners.",
-     "icon": "magnet"
+     "icon": "magnet",
+     "image_caption": "Category example · models vary",
+     "image_url": "https://m.media-amazon.com/images/I/517BCovcZmL._AC_UL320_.jpg"
     },
     {
      "name": "Rechargeable LED work light with magnetic base",
@@ -466,7 +493,9 @@
      ],
      "good_for": "Under-hood work, under-dash work and power outages.",
      "watch_for": "Battery life and brightness vary a lot between models; check the listing.",
-     "icon": "light"
+     "icon": "light",
+     "image_caption": "Category example · models vary",
+     "image_url": "https://m.media-amazon.com/images/I/61jALjfWElL._AC_UL320_.jpg"
     }
    ]
   },
@@ -499,7 +528,8 @@
      "url": "https://www.amazon.com/dp/B07XXSYLL8?tag=wesellfab01-20",
      "asin": "B07XXSYLL8",
      "icon": "thermo",
-     "featured": 8
+     "featured": 8,
+     "image_url": "https://m.media-amazon.com/images/I/71GAhr0v1hL._AC_SL1500_.jpg"
     },
     {
      "name": "Lodge 10.25-inch cast iron skillet",
@@ -516,7 +546,8 @@
      "watch_for": "Hand-wash only. Dry it right away and wipe on a thin coat of oil.",
      "url": "https://www.amazon.com/dp/B00006JSUA?tag=wesellfab01-20",
      "asin": "B00006JSUA",
-     "icon": "pan"
+     "icon": "pan",
+     "image_url": "https://m.media-amazon.com/images/I/71iH2iNxTZL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -548,7 +579,8 @@
      "url": "https://www.amazon.com/dp/B0CFPJYX7P?tag=wesellfab01-20",
      "asin": "B0CFPJYX7P",
      "icon": "book",
-     "featured": 4
+     "featured": 4,
+     "image_url": "https://m.media-amazon.com/images/I/71YwNBmu+aL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -585,7 +617,8 @@
      ],
      "good_for": "Garage fabricators and repair shops cutting brackets, patch panels and plate up to 1/2\" with a clean edge.",
      "watch_for": "You need your own air compressor with clean, dry air. On 120V it drops to 35 A, so plan thick cuts on 240V. It isn't CNC compatible.",
-     "featured": 2
+     "featured": 2,
+     "image_url": "https://m.media-amazon.com/images/I/71bYF9EOuZL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -619,7 +652,8 @@
       "Depth scale on the frame, 3 feed handles"
      ],
      "good_for": "Fabricators, trailer and equipment builders, and anyone drilling big holes in beams or plate that won't fit under a drill press.",
-     "watch_for": "The listing says the magnet needs steel at least 3/8\" (10 mm) thick, and it isn't meant for stainless or cast iron. Use a safety strap when you drill sideways or overhead."
+     "watch_for": "The listing says the magnet needs steel at least 3/8\" (10 mm) thick, and it isn't meant for stainless or cast iron. Use a safety strap when you drill sideways or overhead.",
+     "image_url": "https://m.media-amazon.com/images/I/71nsRPFhVYL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -652,7 +686,8 @@
       "No shielding gas needed"
      ],
      "good_for": "Garage and farm repairs, fence and trailer work, and welding outside where wind blows shielding gas away.",
-     "watch_for": "E71T-GS is rated for single-pass welds, so it isn't the wire for multi-pass structural work. Flux core leaves slag to chip off, and most welders need the polarity switched to DCEN. Check the pack size on the listing before you buy."
+     "watch_for": "E71T-GS is rated for single-pass welds, so it isn't the wire for multi-pass structural work. Flux core leaves slag to chip off, and most welders need the polarity switched to DCEN. Check the pack size on the listing before you buy.",
+     "image_url": "https://m.media-amazon.com/images/I/717SUviakDL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -685,7 +720,8 @@
      "watch_for": "It's a budget hood, so expect simpler headgear and fewer settings than the Lincoln or Miller. Check the listing for the exact clarity rating; it varies between versions.",
      "url": "https://www.amazon.com/dp/B07M5WKCYX?tag=wesellfab01-20",
      "asin": "B07M5WKCYX",
-     "icon": "helmet"
+     "icon": "helmet",
+     "image_url": "https://m.media-amazon.com/images/I/61RH2P7HfvL._AC_SL1500_.jpg"
     },
     {
      "name": "Lincoln Electric Viking 3350",
@@ -705,7 +741,8 @@
      "url": "https://www.amazon.com/dp/B07V9G94NK?tag=wesellfab01-20",
      "asin": "B07V9G94NK",
      "icon": "helmet",
-     "featured": 1
+     "featured": 1,
+     "image_url": "https://m.media-amazon.com/images/I/61ADaQT50KL._SL1500_.jpg"
     },
     {
      "name": "Miller Digital Infinity (ClearLight 4x)",
@@ -723,7 +760,8 @@
      "watch_for": "It's the priciest of the three. The older ClearLight 2.0 version is discontinued, so make sure the listing says ClearLight 4x.",
      "url": "https://www.amazon.com/dp/B0DC1V62WG?tag=wesellfab01-20",
      "asin": "B0DC1V62WG",
-     "icon": "helmet"
+     "icon": "helmet",
+     "image_url": "https://m.media-amazon.com/images/I/51dKHtCJ3gL._AC_SL1254_.jpg"
     },
     {
      "name": "YESWELDER Auto-Darkening Welding Goggles",
@@ -741,7 +779,8 @@
       "Face shield included, works with a hard hat"
      ],
      "good_for": "Tack welds and repairs in cramped spots, plasma cutting and grinding, and anyone who wears a hard hat on site.",
-     "watch_for": "The window is less than half the size of the hoods above and it has only 2 sensors, so treat it as a second option for tight spots, not your all-day helmet."
+     "watch_for": "The window is less than half the size of the hoods above and it has only 2 sensors, so treat it as a second option for tight spots, not your all-day helmet.",
+     "image_url": "https://m.media-amazon.com/images/I/61lrtd3fBjL._AC_SL1500_.jpg"
     }
    ],
    "compare": {
@@ -810,7 +849,8 @@
      "url": "https://www.amazon.com/dp/B00RVZ7DNO?tag=wesellfab01-20",
      "asin": "B00RVZ7DNO",
      "icon": "grinder",
-     "featured": 7
+     "featured": 7,
+     "image_url": "https://m.media-amazon.com/images/I/512aDnM3TbL._AC_SL1000_.jpg"
     },
     {
      "name": "Makita 9557PB",
@@ -828,7 +868,8 @@
      "watch_for": "Less power than the DeWalt when you lean on it with a big flap disc.",
      "url": "https://www.amazon.com/dp/B0009OR8XO?tag=wesellfab01-20",
      "asin": "B0009OR8XO",
-     "icon": "grinder"
+     "icon": "grinder",
+     "image_url": "https://m.media-amazon.com/images/I/51w1qxQiunL._AC_SL1000_.jpg"
     },
     {
      "name": "Metabo HPT G12SR4",
@@ -846,7 +887,8 @@
      "watch_for": "Slide switch stays on if you drop it. 1-year base warranty.",
      "url": "https://www.amazon.com/dp/B07L21GNHL?tag=wesellfab01-20",
      "asin": "B07L21GNHL",
-     "icon": "grinder"
+     "icon": "grinder",
+     "image_url": "https://m.media-amazon.com/images/I/61a3D5SfYHS._AC_SL1000_.jpg"
     }
    ],
    "compare": {
@@ -908,7 +950,8 @@
      "good_for": "Right-handed PC players who want a light wireless mouse for long sessions.",
      "watch_for": "Right-handed only. The 150-hour battery figure needs the latest firmware and 1,000 Hz polling.",
      "icon": "mouse",
-     "video": "https://youtube.com/shorts/WxGji5kgtW8"
+     "video": "https://youtube.com/shorts/WxGji5kgtW8",
+     "image_url": "https://m.media-amazon.com/images/I/71j6PDIwegL._AC_SL1500_.jpg"
     }
    ]
   },
@@ -937,7 +980,8 @@
      ],
      "good_for": "PS5 owners who want a boxed copy to give as a gift and don't need a disc.",
      "watch_for": "There's no disc inside, only a code. Confirm the listing says PS5 before you buy.",
-     "icon": "gamepad"
+     "icon": "gamepad",
+     "image_url": "https://m.media-amazon.com/images/I/812OX5YYvZL._SL1500_.jpg"
     }
    ]
   },
@@ -966,7 +1010,8 @@
      ],
      "good_for": "Xbox Series X|S players who buy digital and want the Ultimate content.",
      "watch_for": "Digital only. Check what the Ultimate Edition Upgrade includes on the Xbox store before you pay extra for it.",
-     "icon": "gamepad"
+     "icon": "gamepad",
+     "image_url": "https://m.media-amazon.com/images/I/71dgS7XFD6L._SL1400_.jpg"
     }
    ]
   },
@@ -997,7 +1042,68 @@
      "good_for": "Whiskey, water, juice or cocktails, and anyone who wants glasses that look good on a bar cart or table.",
      "watch_for": "The 10 oz size is rocks-glass size. Get the 15 oz set if you want bigger pours.",
      "icon": "glass",
-     "video": "https://youtube.com/shorts/6tjWUi5V6oE"
+     "video": "https://youtube.com/shorts/6tjWUi5V6oE",
+     "image_url": "https://m.media-amazon.com/images/I/81ztLxTXrbL._AC_SL1500_.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "weigh-flour-without-the-bowl",
+   "title": "Amazon Basics Kitchen Scale: How Small a Portion Can It Weigh?",
+   "short": "Kitchen scale",
+   "intro": "Flour and the mixing bowl land on the same platform. Tare subtracts the bowl, but the two-gram minimum still matters for a pinch of spice.",
+   "what_to_look_for": [
+    "Compare the smallest portion in your recipe with the two-gram minimum.",
+    "Check that your bowl leaves the display visible.",
+    "Count the bowl toward the physical load on the scale."
+   ],
+   "products": [
+    {
+     "name": "Amazon Basics Digital Kitchen Scale EK3211",
+     "badge": "Weigh into your bowl",
+     "asin": "B06X9NQ8GX",
+     "url": "https://www.amazon.com/dp/B06X9NQ8GX?tag=wesellfab01-20",
+     "summary": "A stainless steel kitchen scale with a tare button and a front display.",
+     "specs": [
+      "2 g minimum load",
+      "11 lb maximum load",
+      "Two AAA batteries included"
+     ],
+     "good_for": "Weighing flour straight into a mixing bowl.",
+     "watch_for": "Portions below 2 g fall outside the stated range.",
+     "source_url": "https://www.amazon.com/dp/B06X9NQ8GX",
+     "cta": "See the exact model on Amazon",
+     "image_url": "https://m.media-amazon.com/images/I/71FjYGjLthL._AC_SL1500_.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "oxo-manual-or-smooth-edge",
+   "title": "OXO Can Openers: Which Version Leaves a Smooth Edge?",
+   "short": "Manual can opener",
+   "intro": "The black manual opener has a cushioned grip and a bottle opener built into its head. Look at the version selector if a smooth lid edge is the feature you need.",
+   "what_to_look_for": [
+    "Look for Black / Manual to match the opener shown.",
+    "Compare how the knob and handles fit your grip.",
+    "Select the separate Smooth Edge model for a side-cut lid."
+   ],
+   "products": [
+    {
+     "name": "OXO Good Grips Soft-Handled Can Opener",
+     "badge": "Check the model selector",
+     "asin": "B00004OCJW",
+     "url": "https://www.amazon.com/dp/B00004OCJW?tag=wesellfab01-20",
+     "summary": "A hand-cranked opener with a broad turning knob and a built-in bottle-cap lifter.",
+     "specs": [
+      "Cushioned handles",
+      "Stainless steel cutting wheel",
+      "Oversized turning knob"
+     ],
+     "good_for": "Opening pantry cans and pry-off bottles.",
+     "watch_for": "The Black / Manual version is a different model from Silver / Smooth Edge.",
+     "source_url": "https://www.oxo.com/more-oxo/soft-handled-can-opener-433.html",
+     "cta": "See the exact model on Amazon",
+     "image_url": "https://m.media-amazon.com/images/I/51NJ8erFERL._AC_SL1500_.jpg"
     }
    ]
   }
@@ -1071,7 +1177,9 @@
    "icon": "pan",
    "guides": [
     "thanksgiving-kitchen",
-    "tortoiseshell-drinking-glasses"
+    "tortoiseshell-drinking-glasses",
+    "weigh-flour-without-the-bowl",
+    "oxo-manual-or-smooth-edge"
    ]
   },
   {
