@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "November 29, 2026",
+ "updated": "November 30, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -969,6 +969,36 @@
      "icon": "gamepad"
     }
    ]
+  },
+  {
+   "slug": "tortoiseshell-drinking-glasses",
+   "title": "Tortoiseshell Drinking Glasses: Amber Tumblers That Stand Out on the Table",
+   "short": "Tortoiseshell glasses",
+   "intro": "Plain glasses disappear on a table. These amber tortoiseshell tumblers don't. Here's what you get, the size, and the catch before you buy.",
+   "what_to_look_for": [
+    "Check the size option. The 10 oz glass is rocks-glass size; there's a 15 oz set for bigger pours.",
+    "Pick the set size you need. The listing offers a set of 4 or a set of 6.",
+    "The pattern is fused into the glass, so it won't fade or peel like a printed design."
+   ],
+   "products": [
+    {
+     "name": "SIPBYSOP Tortoise Shell Drinking Glasses",
+     "badge": "Stands out on the table",
+     "url": "https://www.amazon.com/dp/B0GJS5JDTD?tag=wesellfab01-20",
+     "asin": "B0GJS5JDTD",
+     "summary": "Amber tortoiseshell tumblers in lead-free glass, with thick walls, a weighted base and the pattern fused into the glass.",
+     "specs": [
+      "10 oz capacity (15 oz set also sold)",
+      "3.62 in tall, 2.87 in wide",
+      "Lead-free glass, thick walls",
+      "Weighted, anti-slip base",
+      "Sets of 4 or 6"
+     ],
+     "good_for": "Whiskey, water, juice or cocktails, and anyone who wants glasses that look good on a bar cart or table.",
+     "watch_for": "The 10 oz size is rocks-glass size. Get the 15 oz set if you want bigger pours.",
+     "icon": "glass"
+    }
+   ]
   }
  ],
  "social": {
@@ -1035,11 +1065,12 @@
   {
    "slug": "home",
    "name": "Home & Kitchen",
-   "blurb": "Kitchen gear that works on the busiest day of the year.",
+   "blurb": "Kitchen and table gear worth having out, from cast iron to glassware.",
    "color": "#ff6b8b",
    "icon": "pan",
    "guides": [
-    "thanksgiving-kitchen"
+    "thanksgiving-kitchen",
+    "tortoiseshell-drinking-glasses"
    ]
   },
   {

@@ -132,6 +132,7 @@ ICONS = {
     "monitor": '<path d="M2 6c6-2 14-2 20 0v9c-6 2-14 2-20 0z"/><path d="M12 17v3M8 20h8"/>',
     "tv": '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/>',
     "mouse": '<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v6"/>',
+    "glass": '<path d="M6 3h12l-1.2 16.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3z"/><path d="M6.6 9h10.8"/>',
     "headphones": '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
     "mixer": '<path d="M5 4h10a3 3 0 0 1 3 3v2H8"/><path d="M8 9v4"/><path d="M5 13h9l-1.5 7h-6z"/><path d="M15 9v11"/>',
     "rotary": '<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M11 15h2v3h-2z"/><path d="M12 18v3"/>',
