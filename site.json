@@ -3,18 +3,18 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "November 30, 2026",
+ "updated": "December 2, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
-   "title": "Black Friday 2026: 13 Picks Worth Buying (and the Catch on Each)",
-   "short": "Black Friday 2026",
-   "intro": "Our Black Friday shortlist: tools, a power station, earbuds, a monitor, a TV and a few gifts, each one checked against the maker's specs, with the catch spelled out. Prices move fast this week, so check the current price on Amazon before you buy.",
+   "title": "13 Holiday Gift Picks for the Shop, Home and Desk",
+   "short": "Holiday gift guide",
+   "intro": "Buying someone their first drill kit, a gaming PC or a stand mixer? We checked each pick against the maker's specs. You'll find who it's for, what comes in the box and what you might need to buy separately.",
    "what_to_look_for": [
     "Read the full listing title. Words like \"gaming PC\" don't guarantee a graphics card.",
     "Check what's in the box. \"Tool only\" means no battery or charger.",
     "Compare the deal price with the last few months. A big \"was\" price isn't proof of a deal.",
-    "Prices change hourly during Black Friday week (Nov 19–30). Check the price on Amazon before you check out."
+    "If the gift needs to arrive by a certain day, check the delivery estimate for your address, the current price and the return window on Amazon before ordering."
    ],
    "products": [
     {
@@ -22,7 +22,7 @@
      "badge": "Read the fine print",
      "url": "https://www.amazon.com/dp/B0FD3BCV87?tag=wesellfab01-20",
      "cta": "See the listing on Amazon",
-     "summary": "This is the cheap Ryzen 7 \"gaming PC\" going around this week. It's a solid everyday desktop, but there's no graphics card. Games run on the chip's built-in Radeon graphics.",
+     "summary": "This Ryzen 7 desktop works well for everyday use. Games run on the chip's built-in Radeon graphics because the PC has no dedicated graphics card.",
      "specs": [
       "AMD Ryzen 7 5700G, 8 cores / 16 threads",
       "Integrated Radeon graphics (no graphics card)",
@@ -117,7 +117,7 @@
     },
     {
      "name": "Apple AirPods Pro 3",
-     "badge": "Near their lowest price",
+     "badge": "For iPhone workouts",
      "url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=wesellfab01-20",
      "cta": "Check price on Amazon",
      "summary": "Apple's flagship earbuds, with heart-rate sensing for workouts and up to 4x the noise canceling of the original AirPods Pro.",
@@ -183,7 +183,7 @@
     },
     {
      "name": "Beats Studio Pro Wireless Headphones",
-     "badge": "Big markdown",
+     "badge": "For iPhone and Android",
      "url": "https://www.amazon.com/dp/B0H7Z164PJ?tag=wesellfab01-20",
      "cta": "Check price on Amazon",
      "summary": "Over-ear noise-canceling headphones that work with both iPhone and Android, with lossless audio over USB-C.",
@@ -233,14 +233,14 @@
   },
   {
    "slug": "black-friday-prime",
-   "title": "Amazon Black Friday 2026: Start a Prime Free Trial First",
-   "short": "Black Friday",
-   "intro": "Amazon's Black Friday Week runs November 19–30, and some of the deals are for Prime members only. If you're new to Prime, a 30-day free trial covers the whole sale.",
+   "title": "Is a Prime Free Trial Worth It for Holiday Shopping?",
+   "short": "Prime trial",
+   "intro": "If you're ordering gifts from Amazon, check whether your account offers a 30-day Prime trial. Compare delivery options for the items in your cart and check the renewal date before signing up.",
    "what_to_look_for": [
     "Check that your account shows \"Start your free 30-day trial\". If you've had Prime in the last 12 months you may not qualify.",
     "Students and young adults can check Prime for Young Adults, which has its own longer trial.",
     "The trial renews into a paid membership unless you cancel. Set a reminder a few days before it ends.",
-    "Make a list before the sale starts so you only buy what you meant to buy."
+    "Check the delivery estimate for each gift using the address where you want it sent."
    ],
    "products": [
     {
@@ -248,13 +248,13 @@
      "badge": "Start here",
      "url": "https://www.amazon.com/tryprimefree?tag=wesellfab01-20",
      "cta": "Start the free trial on Amazon",
-     "summary": "Prime members get access to Prime-only deals during Black Friday Week, plus fast free shipping on eligible items. Eligible new members can try it free for 30 days.",
+     "summary": "Prime members get access to member-only offers and fast free shipping on eligible items. Eligible new members can try it free for 30 days.",
      "specs": [
       "30-day free trial for eligible new members",
-      "Some Black Friday and Cyber Monday deals are Prime-only",
+      "Access to Prime-only offers",
       "Includes Prime Video, Amazon Music and Prime Reading"
      ],
-     "good_for": "Anyone planning to shop Amazon's Black Friday Week (Nov 19–30) or Cyber Monday (Nov 30).",
+     "good_for": "Gift shoppers who qualify for the trial and plan to use Prime shipping on eligible orders.",
      "watch_for": "It renews into a paid membership unless you cancel before the trial ends.",
      "icon": "gift",
      "image_caption": "Prime membership · service image",
@@ -557,7 +557,7 @@
    "slug": "gifts-for-readers",
    "title": "Gift for Readers: Kindle Paperwhite",
    "short": "Kindle",
-   "intro": "For the person who reads before bed. Amazon devices often see their best prices around Cyber Monday (November 30).",
+   "intro": "For the person who reads before bed, the Paperwhite has an adjustable warm light. When comparing gifts, check whether the version you picked shows lock-screen ads.",
    "what_to_look_for": [
     "Paperwhite vs. basic Kindle: the Paperwhite is waterproof and has a bigger screen and longer battery life.",
     "Ad-supported versions show ads on the lock screen; the ad-free version costs more.",
@@ -1152,9 +1152,7 @@
   "instagram": ""
  },
  "promo": {
-  "label": "Black Friday Week",
-  "ends": "2026-11-30T23:59:00-08:00",
-  "ends_text": "Ends Mon, Nov 30",
+  "label": "Holiday picks",
   "guide": "black-friday-2026"
  },
  "categories": [
@@ -1174,8 +1172,8 @@
   },
   {
    "slug": "deals",
-   "name": "Black Friday Deals",
-   "blurb": "The week's best buys, each with the catch spelled out.",
+   "name": "Holiday shopping",
+   "blurb": "Gift ideas for the shop, home and desk, plus a guide to shopping with Prime.",
    "color": "#ffc531",
    "icon": "tag",
    "guides": [
