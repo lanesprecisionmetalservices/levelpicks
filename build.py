@@ -210,7 +210,7 @@ def card(p, up, where="card"):
 # ───────────────────────── page shell ─────────────────────────
 def promo_bar(up):
     pr = S.get("promo")
-    if not pr or pr.get("guide") not in GUIDES:
+    if not pr or not pr.get("ends") or pr.get("guide") not in GUIDES:
         return ""
     return f"""<a class="promo" href="{up}guides/{pr['guide']}/" data-ends="{e(pr['ends'])}" hidden>
   <span class="dot"></span><b>{e(pr['label'])}</b><span class="sep">·</span><span data-count>{e(pr['ends_text'])}</span>
@@ -221,7 +221,7 @@ def nav_links(up, active):
     pr = S.get("promo")
     items = [("picks", "All picks", f"{up}picks/"), ("guides", "Guides", f"{up}guides/")]
     if pr and pr.get("guide") in GUIDES:
-        items.append(("deals", "Deals", f"{up}guides/{pr['guide']}/"))
+        items.append(("deals", "Deals" if pr.get("ends") else e(pr["label"]), f"{up}guides/{pr['guide']}/"))
     items += [("books", "Books", f"{up}books/"), ("about", "About", f"{up}about/")]
     return "".join(f'<a href="{h}"{" aria-current=page" if k == active else ""}{" data-deal" if k == "deals" else ""}>{t}</a>'
                    for k, t, h in items)
@@ -292,7 +292,7 @@ def page(title, desc, body, depth, active=None, canonical="", jsonld=None, after
 <a class="skip" href="#main">Skip to content</a>
 <div class="glow" aria-hidden="true"></div>
 <header class="top">
-  {promo_bar(up)}
+{promo_bar(up)}
   <div class="bar">
     <a class="brand" href="{up}" aria-label="{e(S['name'])} home"><span class="vial"><i></i></span>{e(S["name"])}</a>
     <nav class="links" aria-label="Main">{nav_links(up, active)}</nav>
@@ -360,7 +360,7 @@ def follow_block(up):
     return f"""
 <section class="sect band follow rv" style="--c:#ff6b8b">
   <h2 class="h2 big">See it before <em>you buy it.</em></h2>
-  <p class="band-p">Short hands-on videos of the picks: how they work, how they hold up, and what bugs me about them. New ones go up all through Black Friday week.</p>
+  <p class="band-p">Watch the short hands-on videos to see how the picks work, how they hold up and what bugs me about them.</p>
   <div class="socs">{socials()}</div>
 </section>"""
 
@@ -426,7 +426,7 @@ def home():
     <h1>Honest picks.<em>Perfectly level.</em></h1>
     <p class="lede">The short list I'd give a friend for the shop, the garage and the house. Specs checked against the maker, and the catch spelled out before you buy.</p>
     <div class="cta-row">
-      <a class="btn lg" href="{deal_href}" data-deal-cta data-alt-href="picks/" data-alt-text="Browse all picks">Shop Black Friday picks{icon('arrow', 'i sm')}</a>
+      <a class="btn lg" href="{deal_href}" data-deal-cta data-alt-href="picks/" data-alt-text="Browse all picks">{e(pr.get('label', 'Browse all picks'))}{icon('arrow', 'i sm')}</a>
       <a class="lnk big" href="picks/">Or browse all {N_PRODUCTS} picks{icon('arrow', 'i sm')}</a>
     </div>
     <p class="quiet">No paid placements · Same price on Amazon · Updated {e(S['updated'])}</p>
