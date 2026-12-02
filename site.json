@@ -1107,6 +1107,38 @@
      "image_url": "https://m.media-amazon.com/images/I/51NJ8erFERL._AC_SL1500_.jpg"
     }
    ]
+  },
+  {
+   "slug": "bella-slim-toaster-counter-fit",
+   "title": "Will the bella 2-Slice Slim Toaster Fit Your Counter?",
+   "short": "Slim toaster",
+   "intro": "Two slices sit side by side in one long slot, which keeps the narrow side to 3.58 inches. The long side is 14.88 inches, so measure that too before you pick a spot.",
+   "what_to_look_for": [
+    "Measure your counter both ways: 3.58 in across and 14.88 in end to end.",
+    "Check the option on the listing: the 2-slice size in Oatmilk is the one shown here.",
+    "Leave room to reach the dial and lever on the end and to pull out the crumb tray."
+   ],
+   "products": [
+    {
+     "name": "bella 2-Slice Slim Toaster (Oatmilk)",
+     "badge": "Narrow side, long slot",
+     "url": "https://www.amazon.com/dp/B0CYJBB2JQ?tag=wesellfab01-20",
+     "asin": "B0CYJBB2JQ",
+     "summary": "A one-slot toaster that holds two slices side by side, so the body stays 3.58 inches across.",
+     "specs": [
+      "3.58 in across, 6.85 in tall",
+      "14.88 in end to end",
+      "One long slot fits 2 slices side by side",
+      "6 browning shades with cancel",
+      "High-lift lever, removable crumb tray"
+     ],
+     "good_for": "A long, narrow stretch of open counter.",
+     "watch_for": "A short nook: the long side is 14.88 inches.",
+     "source_url": "https://bellakitchenware.com/shop/products/2-slice-slim-toaster/",
+     "cta": "See the exact model on Amazon",
+     "icon": "pan"
+    }
+   ]
   }
  ],
  "social": {
@@ -1180,7 +1212,8 @@
     "thanksgiving-kitchen",
     "tortoiseshell-drinking-glasses",
     "weigh-flour-without-the-bowl",
-    "oxo-manual-or-smooth-edge"
+    "oxo-manual-or-smooth-edge",
+    "bella-slim-toaster-counter-fit"
    ]
   },
   {
