@@ -64,7 +64,8 @@
      "watch_for": "The 1.3Ah batteries are small. Heavy users will want a bigger battery later.",
      "icon": "drill",
      "featured": 5,
-     "image_url": "https://m.media-amazon.com/images/I/81XPDrUh9sL._AC_SL1500_.jpg"
+     "image_url": "https://m.media-amazon.com/images/I/81XPDrUh9sL._AC_SL1500_.jpg",
+     "video": "https://youtube.com/shorts/Jb1B0UzK658"
     },
     {
      "name": "DeWalt 12\" Double Bevel Sliding Miter Saw (DWS780)",
@@ -529,7 +530,8 @@
      "asin": "B07XXSYLL8",
      "icon": "thermo",
      "featured": 8,
-     "image_url": "https://m.media-amazon.com/images/I/71GAhr0v1hL._AC_SL1500_.jpg"
+     "image_url": "https://m.media-amazon.com/images/I/71GAhr0v1hL._AC_SL1500_.jpg",
+     "video": "https://youtube.com/shorts/MHp2gn-xguk"
     },
     {
      "name": "Lodge 10.25-inch cast iron skillet",
@@ -742,7 +744,8 @@
      "asin": "B07V9G94NK",
      "icon": "helmet",
      "featured": 1,
-     "image_url": "https://m.media-amazon.com/images/I/61ADaQT50KL._SL1500_.jpg"
+     "image_url": "https://m.media-amazon.com/images/I/61ADaQT50KL._SL1500_.jpg",
+     "video": "https://youtube.com/shorts/RGM1W4E-iW0"
     },
     {
      "name": "Miller Digital Infinity (ClearLight 4x)",
@@ -838,7 +841,7 @@
      "summary": "An 11-amp paddle-switch grinder, the most powerful of the three.",
      "specs": [
       "11 A, 11,000 RPM",
-      "Paddle switch with lock-on",
+      "Paddle switch with safety lock-off",
       "5/8\"-11 spindle",
       "Tool-free One-Touch guard",
       "Weight: 4.6 lb",
@@ -850,7 +853,8 @@
      "asin": "B00RVZ7DNO",
      "icon": "grinder",
      "featured": 7,
-     "image_url": "https://m.media-amazon.com/images/I/512aDnM3TbL._AC_SL1000_.jpg"
+     "image_url": "https://m.media-amazon.com/images/I/512aDnM3TbL._AC_SL1000_.jpg",
+     "video": "https://youtube.com/shorts/utl2oRhCUq4"
     },
     {
      "name": "Makita 9557PB",
@@ -904,7 +908,7 @@
       "DeWalt DWE402",
       "11 A",
       "11,000",
-      "Paddle, lock-on",
+      "Paddle, lock-off",
       "4.6 lb"
      ],
      [
