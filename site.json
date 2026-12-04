@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "December 2, 2026",
+ "updated": "December 4, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -1144,6 +1144,230 @@
      "video": "https://youtube.com/shorts/2YX1lQ5zJJ4"
     }
    ]
+  },
+  {
+   "slug": "yeswelder-flux-135pro-gasless",
+   "title": "Does the YESWELDER FLUX-135PRO Need a Gas Bottle?",
+   "short": "Flux 135 Pro welder",
+   "intro": "Not for flux core. The included flux-core wire shields the weld itself, so you can start without a gas bottle. It also runs lift TIG and stick, up to 135 amps on a 110 V circuit. The catch is thickness: for flux core, YESWELDER recommends steel up to 3/16 inch.",
+   "what_to_look_for": [
+    "Match FLUX-135PRO on the box and the front panel.",
+    "Flux core needs no gas. Lift TIG needs a torch and argon, which aren't covered here.",
+    "Check your breaker and ventilation before the first bead.",
+    "For flux core, plan on steel up to 3/16 in, per the maker."
+   ],
+   "products": [
+    {
+     "name": "YESWELDER FLUX-135PRO 3-in-1 Welder",
+     "badge": "Gasless flux core, 3-in-1",
+     "url": "https://www.amazon.com/dp/B08CBBHFX5?tag=wesellfab01-20",
+     "asin": "B08CBBHFX5",
+     "summary": "A 110 V welder that runs flux core, lift TIG and stick from one knob, with flux-core wire in the box.",
+     "specs": [
+      "3-in-1: flux core (gasless), lift TIG, stick",
+      "Up to 135 A",
+      "Synergic control matches the voltage",
+      "Flux-core wire included",
+      "Plugs into a 110 V circuit"
+     ],
+     "good_for": "Garage repairs and light fabrication without buying a gas bottle.",
+     "watch_for": "Thicker steel: for flux core the maker recommends up to 3/16 in.",
+     "cta": "See the exact model on Amazon",
+     "icon": "spool",
+     "source_url": "https://yeswelder.com/products/gasless-mig-welder-135a"
+    }
+   ]
+  },
+  {
+   "slug": "strong-hand-msa46-hd-magnet-square",
+   "title": "Strong Hand MSA46-HD: What Does 90 lb of Pull Really Mean?",
+   "short": "MSA46-HD magnet square",
+   "intro": "Strong Hand rates the Adjust-O MSA46-HD at 90 pounds of pull, measured on its longest side against 3/8 inch steel. That fine print matters if you tack thinner stock. The on/off switch lets you set the square before the magnet grabs.",
+   "what_to_look_for": [
+    "Match MSA46-HD on the label.",
+    "The 90 lb rating is on the longest side against 3/8 in steel. Thinner stock gives less hold.",
+    "It's made for tacking, not for holding parts during full welds.",
+    "Switch it off to place it, then lock it on."
+   ],
+   "products": [
+    {
+     "name": "Strong Hand Tools MSA46-HD Adjust-O Magnet Square",
+     "badge": "On/off switch, 45 and 90 degrees",
+     "url": "https://www.amazon.com/dp/B000VH8040?tag=wesellfab01-20",
+     "asin": "B000VH8040",
+     "summary": "A switchable magnet square that holds stock at 45 and 90 degrees for tack welding.",
+     "specs": [
+      "On/off switch",
+      "Holds stock at 45 and 90 degrees",
+      "Double plate, 4.4 x 3.8 in",
+      "90 lb pull, rated on the longest side against 3/8 in steel",
+      "For tack welding only"
+     ],
+     "good_for": "Squaring up frames and brackets before you tack them.",
+     "watch_for": "Thin sheet: the 90 lb figure is rated on 3/8 in steel.",
+     "cta": "See the exact model on Amazon",
+     "icon": "magnet",
+     "source_url": "https://www.stronghandtools.com/products/msa"
+    }
+   ]
+  },
+  {
+   "slug": "vevor-3-tier-welding-cart-load",
+   "title": "How Much Can the VEVOR 3-Tier Welding Cart Carry While Rolling?",
+   "short": "VEVOR welding cart",
+   "intro": "VEVOR rates this 3-tier cart at 400 pounds parked, but 370 pounds once it rolls. Add up the machine, the cylinders and the tools before you load it. It has swivel front casters and two chained cylinder slots at the back.",
+   "what_to_look_for": [
+    "Rolling limit is 370 lb; parked is 400 lb. Total everything aboard.",
+    "Two chained slots at the back hold cylinders upright.",
+    "Both front casters swivel 360 degrees for steering.",
+    "The listing calls it a 3-tier cart: machine on top, tools below."
+   ],
+   "products": [
+    {
+     "name": "VEVOR 3-Tier Welding Cart (400 lb)",
+     "badge": "400 lb parked, 370 lb rolling",
+     "url": "https://www.amazon.com/dp/B0C84DHTNB?tag=wesellfab01-20",
+     "asin": "B0C84DHTNB",
+     "summary": "A 3-tier steel cart with chained cylinder slots and swivel front casters for a welder and its tools.",
+     "specs": [
+      "3 tiers: machine on top, tools below",
+      "400 lb static (parked) capacity",
+      "370 lb dynamic (rolling) capacity",
+      "2 front casters swivel 360 degrees",
+      "2 chained cylinder slots at the back"
+     ],
+     "good_for": "Keeping a welder, cylinder and consumables together on one cart.",
+     "watch_for": "A heavy load on the move: the rolling limit is 370 lb.",
+     "cta": "See the exact model on Amazon",
+     "icon": "box"
+    }
+   ]
+  },
+  {
+   "slug": "ludilo-snowflake-window-clings",
+   "title": "How Do You Put Snowflakes on a Window Without Tape?",
+   "short": "Snowflake window clings",
+   "intro": "Static clings hold on by themselves, so there's no tape and no glue. This LUDILO pack has 135 snowflakes in three sizes and peels off with no sticky residue. The catch: they only hold on smooth surfaces.",
+   "what_to_look_for": [
+    "Wipe the glass clean first.",
+    "Keep them out of direct sun.",
+    "Smooth glass, mirrors and tile work; frosted or textured glass won't.",
+    "Use the big flakes to frame the window and the small ones to fill gaps."
+   ],
+   "products": [
+    {
+     "name": "LUDILO 135-Piece Snowflake Window Clings",
+     "badge": "135 static clings, 3 sizes",
+     "url": "https://www.amazon.com/dp/B07HHBQJGJ?tag=wesellfab01-20",
+     "asin": "B07HHBQJGJ",
+     "summary": "White static snowflakes for windows and mirrors that stick without glue and peel off clean.",
+     "specs": [
+      "135 pieces",
+      "3 sizes: 2.1, 3.1 and 4.3 in",
+      "Static cling, no glue",
+      "Peels off with no sticky residue",
+      "For smooth surfaces only"
+     ],
+     "good_for": "Decorating windows and mirrors for the season and taking it down after.",
+     "watch_for": "Frosted, textured or dirty glass: they only hold on smooth surfaces.",
+     "cta": "See the exact model on Amazon",
+     "icon": "gift"
+    }
+   ]
+  },
+  {
+   "slug": "little-elf-wrapping-paper-cutter",
+   "title": "Will the Little ELF Cutter Fit Your Wrapping Paper Roll?",
+   "short": "Little ELF cutter",
+   "intro": "The Little ELF slides along the roll and a steel blade tucked in a safety slot cuts a straight line, no scissors. Left on the roll, it keeps the paper from unrolling in storage. The catch: it fits rolls up to 2.25 inches across, so measure yours first.",
+   "what_to_look_for": [
+    "Measure across the end of your roll: up to 2.25 in fits.",
+    "The green 2-pack has two cutters, so two people can wrap at once.",
+    "Made in the USA, per Little ELF."
+   ],
+   "products": [
+    {
+     "name": "Little ELF Gift Wrap Cutter (Green 2-Pack)",
+     "badge": "Straight cuts, no scissors",
+     "url": "https://www.amazon.com/dp/B07V738J4Y?tag=wesellfab01-20",
+     "asin": "B07V738J4Y",
+     "summary": "A sliding wrapping-paper cutter with a steel blade in a safety slot that also holds the roll closed.",
+     "specs": [
+      "Steel blade in a safety slot",
+      "Cuts a straight line as it slides",
+      "Stays on the roll for storage",
+      "2 cutters in the pack",
+      "Made in the USA",
+      "Fits rolls up to 2.25 in across"
+     ],
+     "good_for": "Wrapping a lot of gifts with clean, straight edges.",
+     "watch_for": "Wide rolls: it fits up to 2.25 in across.",
+     "cta": "See the exact model on Amazon",
+     "icon": "gift",
+     "source_url": "https://www.littleelfproducts.com/products/green-little-elf-2-pack"
+    }
+   ]
+  },
+  {
+   "slug": "vibelite-magnetic-pickup-light",
+   "title": "VIBELITE Magnetic Pickup Light: Reach the Screw Behind the Bench",
+   "short": "Magnetic pickup light",
+   "intro": "This VIBELITE tool telescopes from pocket size out to 22 inches, bends a full circle at the neck and lights the tip with three LEDs. A magnetic head grabs steel screws and nuts. The catch: it only picks up steel and iron, and it runs on four LR44 button batteries.",
+   "what_to_look_for": [
+    "The magnet grabs steel and iron only, not aluminum or brass.",
+    "It runs on 4 LR44 button batteries.",
+    "The magnetic base sticks to a toolbox for hands-free light."
+   ],
+   "products": [
+    {
+     "name": "VIBELITE Telescoping Magnetic Pickup Tool with LED Light",
+     "badge": "22 in reach, 3 LEDs",
+     "url": "https://www.amazon.com/dp/B01HHRDXWK?tag=wesellfab01-20",
+     "asin": "B01HHRDXWK",
+     "summary": "A telescoping pickup tool with a bendable neck, LED tip light and a magnet at each end.",
+     "specs": [
+      "Telescopes from 8.6 in to 22 in",
+      "Flexible neck bends 360 degrees",
+      "3 LEDs at the tip",
+      "Magnetic head and magnetic base",
+      "Runs on 4 LR44 button batteries"
+     ],
+     "good_for": "Fishing dropped screws and nuts out of engine bays and from behind benches.",
+     "watch_for": "Non-magnetic parts: aluminum and brass won't stick.",
+     "cta": "See the exact model on Amazon",
+     "icon": "light"
+    }
+   ]
+  },
+  {
+   "slug": "lisen-adjustable-phone-stand",
+   "title": "LISEN Adjustable Desk Stand: Get Your Phone Off the Coffee Mug",
+   "short": "Adjustable phone stand",
+   "intro": "Pull the post up to bring the screen closer to eye level, then tilt the cradle back to cut glare. There's room at the bottom of the cradle for a charging cable, and it holds a phone sideways or a tablet. The catch: with a bigger device, keep the post low so it stays steady.",
+   "what_to_look_for": [
+    "Check the listing option: the black adjustable stand is the one shown here.",
+    "Lower the post with a tablet or a big phone for stability.",
+    "Route the charging cable through the gap at the bottom of the cradle."
+   ],
+   "products": [
+    {
+     "name": "LISEN Adjustable Phone and Tablet Desk Stand (Black)",
+     "badge": "Height and angle adjust",
+     "url": "https://www.amazon.com/dp/B07Z82895W?tag=wesellfab01-20",
+     "asin": "B07Z82895W",
+     "summary": "A desk stand with an adjustable post and tilting cradle that leaves room for a charging cable.",
+     "specs": [
+      "Adjustable post height",
+      "Tilting cradle",
+      "Room at the bottom of the cradle for a charging cable",
+      "Holds a phone upright or sideways, or a tablet"
+     ],
+     "good_for": "Video calls, recipes and watching at a desk or counter.",
+     "watch_for": "Big devices raised high: keep the post low for stability.",
+     "cta": "See the exact model on Amazon",
+     "icon": "monitor"
+    }
+   ]
   }
  ],
  "social": {
@@ -1167,7 +1391,10 @@
     "4-5-inch-angle-grinders",
     "plasma-cutters",
     "mag-drills",
-    "welding-supplies"
+    "welding-supplies",
+    "yeswelder-flux-135pro-gasless",
+    "strong-hand-msa46-hd-magnet-square",
+    "vevor-3-tier-welding-cart-load"
    ]
   },
   {
@@ -1178,7 +1405,9 @@
    "icon": "tag",
    "guides": [
     "black-friday-2026",
-    "black-friday-prime"
+    "black-friday-prime",
+    "little-elf-wrapping-paper-cutter",
+    "ludilo-snowflake-window-clings"
    ]
   },
   {
@@ -1189,7 +1418,8 @@
    "icon": "car",
    "guides": [
     "car-emergency-kit",
-    "garage-stocking-stuffers"
+    "garage-stocking-stuffers",
+    "vibelite-magnetic-pickup-light"
    ]
   },
   {
@@ -1216,7 +1446,8 @@
     "tortoiseshell-drinking-glasses",
     "weigh-flour-without-the-bowl",
     "oxo-manual-or-smooth-edge",
-    "bella-slim-toaster-counter-fit"
+    "bella-slim-toaster-counter-fit",
+    "lisen-adjustable-phone-stand"
    ]
   },
   {
