@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "December 4, 2026",
+ "updated": "December 8, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -1368,6 +1368,68 @@
      "icon": "monitor"
     }
    ]
+  },
+  {
+   "slug": "womier-sk80-black-kanagawa",
+   "title": "Womier SK80 Black Kanagawa: The Keyboard With Its Own GIF Screen",
+   "short": "Womier SK80 Black Kanagawa",
+   "intro": "The Womier SK80 puts a small screen above the arrow keys that plays a GIF you load through Womier's software. It's a 75% board with 81 keys, hot-swappable switches and a gasket-mounted build. The catch: this SK80 is wired only, over USB-C. The wireless model is the SK80 Pro.",
+   "what_to_look_for": [
+    "Match \"SK80\" and \"Black Kanagawa\" on the listing and the box. The wireless version is sold as the SK80 Pro.",
+    "75% layout: the arrow keys stay, the number pad goes. If you type a lot of numbers, check that works for you.",
+    "Hot-swap means you can pull a switch out and press a new one in, no soldering. Check switch compatibility before buying spares."
+   ],
+   "products": [
+    {
+     "name": "Womier SK80 Keyboard, Black Kanagawa (Wired)",
+     "badge": "Built-in GIF screen",
+     "url": "https://www.amazon.com/dp/B0C9ZJHQHM?tag=wesellfab01-20",
+     "asin": "B0C9ZJHQHM",
+     "summary": "A 75% keyboard with a small screen above the arrows for your own GIF, hot-swappable switches and a gasket mount.",
+     "specs": [
+      "Built-in screen plays your own GIF (loaded through Womier's software)",
+      "81 keys, 75% layout",
+      "Hot-swappable switches",
+      "Gasket-mounted build",
+      "Wired, USB-C"
+     ],
+     "good_for": "Desk setups where you want a compact board with a bit of personality.",
+     "watch_for": "Wired only. For wireless, look for the SK80 Pro instead.",
+     "icon": "keyboard",
+     "video": "https://youtube.com/shorts/74NP-pDNbzw"
+    }
+   ]
+  },
+  {
+   "slug": "redragon-k521-r-keyboard",
+   "title": "Redragon K521-R: 25-Key Rollover in a Full-Size Membrane Board",
+   "short": "Redragon K521-R",
+   "intro": "Redragon rates the K521-R at 25-key rollover with anti-ghosting, so it should catch a lot of keys pressed at once. It's full size with 104 keys and a number pad, six RGB lighting zones and double-shot keycaps. The catch: it's a membrane board, not mechanical.",
+   "what_to_look_for": [
+    "Match \"K521-R\" on the listing and the box.",
+    "25-key rollover is the maker's rating. Test the shortcut combos you actually use when it arrives.",
+    "Membrane, not mechanical: no individual switches to swap. If you want those, skip this one."
+   ],
+   "products": [
+    {
+     "name": "Redragon K521-R Full-Size RGB Keyboard",
+     "badge": "25-key rollover (maker rating)",
+     "url": "https://www.amazon.com/dp/B0DRFGNWV1?tag=wesellfab01-20",
+     "asin": "B0DRFGNWV1",
+     "summary": "A full-size membrane keyboard with 25-key rollover, six RGB zones and double-shot keycaps.",
+     "specs": [
+      "25-key rollover with anti-ghosting (maker rating)",
+      "Full size, 104 keys with a number pad",
+      "6 RGB lighting zones, 4 brightness levels",
+      "Spill-resistant design",
+      "Double-shot keycaps with permanent legends"
+     ],
+     "good_for": "A full-size board for games and work where you want the number pad.",
+     "watch_for": "Membrane, not mechanical.",
+     "icon": "keyboard",
+     "video": "https://youtube.com/shorts/e7NIzdn5zd0"
+    }
+   ]
   }
  ],
  "social": {
@@ -1432,7 +1494,9 @@
     "gta-6-launch-gear",
     "razer-deathadder-v4-pro",
     "gta-6-ps5-code-in-box",
-    "gta-6-xbox-ultimate-edition"
+    "gta-6-xbox-ultimate-edition",
+    "womier-sk80-black-kanagawa",
+    "redragon-k521-r-keyboard"
    ]
   },
   {
