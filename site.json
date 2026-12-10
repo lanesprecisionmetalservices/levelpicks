@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "December 8, 2026",
+ "updated": "December 9, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -1437,6 +1437,37 @@
      "video": "https://youtube.com/shorts/e7NIzdn5zd0"
     }
    ]
+  },
+  {
+   "slug": "thosaf-screw-extractor-set",
+   "title": "THOSAF Screw Extractor Set: How to Get a Stripped Screw Out",
+   "short": "THOSAF screw extractor set",
+   "intro": "When a screw head strips and the bit just spins, a screw extractor gets it out. THOSAF's bits are double-ended: one end drills a small seat into the stripped head, then you flip the bit and the other end bites and backs the screw out, counterclockwise. The set covers five sizes, #0 to #4. The catch: your drill has to run in reverse.",
+   "what_to_look_for": [
+    "Your drill needs a reverse setting. The extractor end only grips when it turns counterclockwise.",
+    "Run it at a moderate speed with steady pressure. THOSAF's own instructions say not too fast.",
+    "Pick the size that fits the screw. If it won't grab, step up one size and use the same hole, with no new drilling."
+   ],
+   "products": [
+    {
+     "name": "THOSAF Damaged Screw Extractor Set",
+     "badge": "Double-ended, 5 sizes",
+     "url": "https://www.amazon.com/dp/B0BTNT4225?tag=wesellfab01-20",
+     "asin": "B0BTNT4225",
+     "summary": "Double-ended bits: one end drills a seat into a stripped screw, the other end bites and backs it out.",
+     "specs": [
+      "Double-ended, 2 in 1: drill end + extractor end",
+      "5 sizes, numbered #0 to #4",
+      "Each bit 50 mm long",
+      "Bits marked HSS 4341 (high-speed steel)",
+      "Shown on rusted, broken and stripped screws"
+     ],
+     "good_for": "Anyone with a toolbox who has ever fought a stripped screw. An easy stocking stuffer.",
+     "watch_for": "Needs a drill that runs in reverse, at a moderate speed.",
+     "icon": "drill",
+     "video": "https://youtube.com/shorts/qCERh1nIO3Q"
+    }
+   ]
   }
  ],
  "social": {
@@ -1488,7 +1519,8 @@
    "guides": [
     "car-emergency-kit",
     "garage-stocking-stuffers",
-    "vibelite-magnetic-pickup-light"
+    "vibelite-magnetic-pickup-light",
+    "thosaf-screw-extractor-set"
    ]
   },
   {
