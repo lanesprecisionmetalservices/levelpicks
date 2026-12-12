@@ -67,7 +67,7 @@ PRODUCTS = []  # every product once, with its guide and category
 _seen = set()
 for g in S["guides"]:
     for p in g["products"]:
-        base = slugify(p["name"])
+        base = p.get("slug") or slugify(p["name"])
         slug, k = base, 2
         while slug in _seen:
             slug, k = f"{base}-{k}", k + 1
