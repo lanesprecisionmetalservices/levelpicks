@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "December 9, 2026",
+ "updated": "December 11, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -1499,6 +1499,72 @@
      "video": "https://youtube.com/shorts/bQ-qHX9_6Xg"
     }
    ]
+  },
+  {
+   "slug": "irwin-mig-welding-pliers",
+   "title": "IRWIN Vise-Grip MIG Welding Pliers: One Tool for Nozzle and Tip Maintenance",
+   "short": "IRWIN Vise-Grip 1873303 MIG pliers",
+   "intro": "Spatter builds up inside a MIG nozzle, and contact tips wear out. MIG pliers (welpers) handle that everyday gun maintenance in one tool. IRWIN's 8-inch Vise-Grip 1873303 has a shaped nose for digging out spatter, jaws for pulling and installing tips and nozzles, a hardened edge for snipping wire, and spring-loaded handles. The catch: they don't lock, so they're not a clamp for holding parts.",
+   "what_to_look_for": [
+    "These are maintenance pliers, not locking pliers. For holding parts during fit-up, use a clamp or a welding magnet.",
+    "Check that the jaws fit your gun's nozzle and contact tips before you rely on them for swaps.",
+    "Knock spatter out while it's fresh and the nozzle has cooled. Packed spatter can choke the gas flow and hurt the weld."
+   ],
+   "products": [
+    {
+     "name": "IRWIN Vise-Grip 1873303 MIG Welding Pliers",
+     "slug": "irwin-vise-grip-1873303",
+     "badge": "8-inch MIG pliers",
+     "url": "https://www.amazon.com/dp/B00DSW42NI?tag=wesellfab01-20",
+     "asin": "B00DSW42NI",
+     "summary": "8-inch MIG pliers that dig out nozzle spatter, pull and install tips and nozzles, and snip wire.",
+     "specs": [
+      "8-inch MIG welding pliers, model 1873303",
+      "Specially designed nose for removing welding spatter",
+      "Multiple jaws for drawing out wire and removing or installing tips and nozzles",
+      "Induction-hardened cutting edge",
+      "Hammer for light welding gun maintenance",
+      "Spring-loaded handles, dipped grips",
+      "IRWIN Vise-Grip lifetime guarantee"
+     ],
+     "good_for": "Anyone who runs a MIG welder and is tired of reaching for three tools to clean the gun.",
+     "watch_for": "They don't lock. Use a clamp or magnet to hold parts.",
+     "icon": "spool",
+     "video": "https://youtube.com/shorts/liG4jSKY__w"
+    }
+   ]
+  },
+  {
+   "slug": "logitech-studio-series-mouse-pad",
+   "title": "Logitech Studio Series Mouse Pad: A Small Pad That Wipes Clean",
+   "short": "Logitech Studio Series mouse pad",
+   "intro": "One spill shouldn't ruin a mouse pad. Logitech's Studio Series pad has a spill-proof coating, so accidental spills wipe away from the smooth cloth surface. A natural rubber base keeps it from sliding, and flat-stitched edges resist fraying. The catch: it's compact, 230 by 200 mm (about 9 by 7.9 inches), so measure your mouse sweep first.",
+   "what_to_look_for": [
+    "Measure your mouse sweep. At 230 x 200 mm it suits a normal-speed mouse; a low-sensitivity setup that swings wide will run off the edge.",
+    "Spill-proof means accidental spills wipe away. Blot and wipe them; it isn't meant to be soaked.",
+    "Logitech sells it in more colors. The link is for graphite, so check the color on the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "Logitech Studio Series Mouse Pad",
+     "badge": "Spill-proof, rubber base",
+     "url": "https://www.amazon.com/dp/B09DV56338?tag=wesellfab01-20",
+     "asin": "B09DV56338",
+     "summary": "A compact cloth mouse pad with a spill-proof coating, a natural rubber base and flat-stitched edges.",
+     "specs": [
+      "Spill-proof coating; liquids can be wiped away",
+      "Smooth, fine-weave cloth surface",
+      "Natural rubber anti-slip base",
+      "Anti-fraying flat-stitched edges",
+      "230 x 200 x 2 mm (about 9 x 7.9 x 0.08 in)",
+      "Graphite, part 956-000035"
+     ],
+     "good_for": "A tidy desk, a laptop setup, or anyone who drinks coffee next to the mouse.",
+     "watch_for": "It's compact. Measure your mouse sweep first.",
+     "icon": "mouse",
+     "video": "https://youtube.com/shorts/7jcXUWEH9GM"
+    }
+   ]
   }
  ],
  "social": {
@@ -1525,7 +1591,8 @@
     "welding-supplies",
     "yeswelder-flux-135pro-gasless",
     "strong-hand-msa46-hd-magnet-square",
-    "vevor-3-tier-welding-cart-load"
+    "vevor-3-tier-welding-cart-load",
+    "irwin-mig-welding-pliers"
    ]
   },
   {
@@ -1567,7 +1634,8 @@
     "gta-6-xbox-ultimate-edition",
     "womier-sk80-black-kanagawa",
     "redragon-k521-r-keyboard",
-    "aothia-black-pu-leather-desk-pad"
+    "aothia-black-pu-leather-desk-pad",
+    "logitech-studio-series-mouse-pad"
    ]
   },
   {
