@@ -1599,6 +1599,102 @@
      "video": "https://youtube.com/shorts/-UnaXp5TMnE"
     }
    ]
+  },
+  {
+   "slug": "divoom-ditoo-retro-speaker",
+   "title": "Divoom Ditoo Retro: A Pixel Art Bluetooth Speaker for Your Desk",
+   "short": "Divoom Ditoo Retro speaker",
+   "intro": "Want a speaker that actually looks good on your desk? Divoom's Ditoo Retro is a 15W Bluetooth speaker shaped like a little retro computer, with a 16x16 LED pixel screen on the front that you set from the Divoom app. It also has an alarm, white noise and mini games. The catch: a 16x16 screen shows chunky pixel art, not photos.",
+   "what_to_look_for": [
+    "16x16 is a small grid. It's made for pixel art, icons and simple animations, not photos or readable text.",
+    "The screen and the extra features (alarm, white noise, mini games) are set up in the Divoom app, so plan on installing it.",
+    "The link is for the Ditoo Retro in White. Divoom sells other colors, so check the color on the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "Divoom Ditoo Retro Pixel Art 15W Bluetooth Speaker (White)",
+     "slug": "divoom-ditoo-retro",
+     "badge": "Pixel art screen, 15W",
+     "url": "https://www.amazon.com/dp/B07YWWPV7L?tag=wesellfab01-20",
+     "asin": "B07YWWPV7L",
+     "summary": "A 15W Bluetooth speaker with a 16x16 LED pixel screen you control from the Divoom app, plus an alarm, white noise and mini games.",
+     "specs": [
+      "15W Bluetooth speaker",
+      "16x16 LED front screen",
+      "Controlled from the Divoom app",
+      "Alarm",
+      "White noise",
+      "Mini games",
+      "White"
+     ],
+     "good_for": "Anyone who wants a desk speaker that doubles as a pixel art display, or a fun gift for a gamer's setup.",
+     "watch_for": "The 16x16 screen shows chunky pixel art, not photos.",
+     "icon": "gamepad"
+    }
+   ]
+  },
+  {
+   "slug": "milwaukee-2729-20-band-saw",
+   "title": "Milwaukee M18 FUEL Deep Cut Band Saw (2729-20): Cordless, 5 x 5 in. in One Pass",
+   "short": "Milwaukee 2729-20 band saw",
+   "intro": "Still cutting tube with a grinder? Milwaukee's M18 FUEL Deep Cut band saw (2729-20) is cordless and cuts up to 5 x 5 in. material in one pass, with an adjustable shoe for larger stock and an all-metal direct drive. The catch: it's sold tool only, so the battery and charger are extra.",
+   "what_to_look_for": [
+    "The 2729-20 is tool only. If you're not already on Milwaukee's M18 batteries, budget for a battery and charger.",
+    "5 x 5 in. is the one-pass capacity. The adjustable shoe helps with larger stock.",
+    "Match the blade to the material. A finer tooth count suits thin-wall tube; a coarser one suits thick solid stock."
+   ],
+   "products": [
+    {
+     "name": "Milwaukee M18 FUEL Deep Cut Band Saw, Tool Only (2729-20)",
+     "slug": "milwaukee-2729-20",
+     "badge": "Cordless, 5 x 5 in. capacity",
+     "url": "https://www.amazon.com/dp/B00LBHJ688?tag=wesellfab01-20",
+     "asin": "B00LBHJ688",
+     "summary": "A cordless M18 FUEL band saw that cuts up to 5 x 5 in. in one pass, with an adjustable shoe and an all-metal direct drive.",
+     "specs": [
+      "Cordless, M18 FUEL",
+      "Cuts up to 5 in. x 5 in. in one pass",
+      "Adjustable shoe for larger stock",
+      "All-metal direct drive",
+      "Tool only (battery and charger sold separately)"
+     ],
+     "good_for": "Fabricators and garage shops cutting square tube, pipe and rod away from an outlet.",
+     "watch_for": "Tool only: battery and charger are sold separately.",
+     "icon": "saw"
+    }
+   ]
+  },
+  {
+   "slug": "paulas-choice-2-bha-exfoliant",
+   "title": "Paula's Choice 2% BHA Liquid Exfoliant: A Leave-On Salicylic Acid Step",
+   "short": "Paula's Choice 2% BHA exfoliant",
+   "intro": "Pores that always look clogged? Paula's Choice SKIN PERFECTING 2% BHA Liquid Exfoliant is a weightless leave-on liquid with salicylic acid. Paula's Choice says it unclogs and shrinks enlarged pores, and calls it great for daily use. You swipe it on with a cotton pad and leave it on. The catch: it's an acid exfoliant, so wear sunscreen during the day.",
+   "what_to_look_for": [
+    "It's a leave-on exfoliant: swipe it on with a cotton pad and don't rinse it off.",
+    "It's an acid exfoliant, so wear sunscreen during the day. Follow the directions on the bottle.",
+    "The link is for the full-size 4 fl oz / 118 ml bottle. Paula's Choice also sells a travel size and a gel version, so check the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "Paula's Choice SKIN PERFECTING 2% BHA Liquid Exfoliant (4 fl oz / 118 ml)",
+     "slug": "paulas-choice-2-bha",
+     "badge": "2% BHA, leave-on",
+     "url": "https://www.amazon.com/dp/B00949CTQQ?tag=wesellfab01-20",
+     "asin": "B00949CTQQ",
+     "summary": "A weightless leave-on liquid exfoliant with 2% BHA (salicylic acid) that Paula's Choice says unclogs and shrinks enlarged pores.",
+     "specs": [
+      "2% BHA (salicylic acid)",
+      "Leave-on liquid exfoliant",
+      "Weightless",
+      "For daily use (per Paula's Choice)",
+      "All skin types (per the listing)",
+      "4 fl oz / 118 ml"
+     ],
+     "good_for": "Anyone whose pores always look clogged and who wants a simple leave-on step after cleansing.",
+     "watch_for": "It's an acid exfoliant, so wear sunscreen during the day.",
+     "icon": "tag"
+    }
+   ]
   }
  ],
  "social": {
@@ -1626,7 +1722,8 @@
     "yeswelder-flux-135pro-gasless",
     "strong-hand-msa46-hd-magnet-square",
     "vevor-3-tier-welding-cart-load",
-    "irwin-mig-welding-pliers"
+    "irwin-mig-welding-pliers",
+    "milwaukee-2729-20-band-saw"
    ]
   },
   {
@@ -1670,7 +1767,8 @@
     "redragon-k521-r-keyboard",
     "aothia-black-pu-leather-desk-pad",
     "logitech-studio-series-mouse-pad",
-    "aula-f75-pro-keyboard"
+    "aula-f75-pro-keyboard",
+    "divoom-ditoo-retro-speaker"
    ]
   },
   {
@@ -1685,7 +1783,8 @@
     "weigh-flour-without-the-bowl",
     "oxo-manual-or-smooth-edge",
     "bella-slim-toaster-counter-fit",
-    "lisen-adjustable-phone-stand"
+    "lisen-adjustable-phone-stand",
+    "paulas-choice-2-bha-exfoliant"
    ]
   },
   {
