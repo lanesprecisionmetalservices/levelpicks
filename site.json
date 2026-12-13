@@ -1565,6 +1565,40 @@
      "video": "https://youtube.com/shorts/7jcXUWEH9GM"
     }
    ]
+  },
+  {
+   "slug": "aula-f75-pro-keyboard",
+   "title": "AULA F75 Pro: A Wireless 75% Keyboard With Hot-Swap Switches",
+   "short": "AULA F75 Pro keyboard",
+   "intro": "Want a wireless 75% keyboard? AULA's F75 Pro connects three ways: 2.4GHz wireless, Bluetooth 5.0 or a USB-C cable. The switches are pre-lubed Reaper switches and they're hot-swappable, the keycaps are side-printed PBT, and there's a knob and RGB backlighting. The catch: a 75% layout has no number pad.",
+   "what_to_look_for": [
+    "A 75% layout drops the number pad. If you type a lot of numbers, plan on a separate numpad or a full-size board.",
+    "Hot-swappable means you can pull and change the switches. Check the switch type a replacement uses before you buy one.",
+    "The link is for the F75 Pro in Black. AULA sells other colors, so check the color on the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "AULA F75 Pro Wireless Mechanical Keyboard (Black)",
+     "slug": "aula-f75-pro",
+     "badge": "Wireless 75%, hot-swap",
+     "url": "https://www.amazon.com/dp/B0D14N2QZF?tag=wesellfab01-20",
+     "asin": "B0D14N2QZF",
+     "summary": "A 75% mechanical keyboard with hot-swappable pre-lubed Reaper switches, side-printed PBT keycaps, a knob and RGB, over 2.4GHz, Bluetooth or USB-C.",
+     "specs": [
+      "75% layout with a knob",
+      "Hot-swappable",
+      "Pre-lubed Reaper switches",
+      "Side-printed PBT keycaps",
+      "RGB backlit",
+      "2.4GHz wireless, Bluetooth 5.0 or USB-C wired",
+      "F75 Pro-Black"
+     ],
+     "good_for": "Anyone who wants a compact wireless keyboard that can switch between a PC, a laptop and a cable.",
+     "watch_for": "It's a 75% layout, so there's no number pad.",
+     "icon": "keyboard",
+     "video": "https://youtube.com/shorts/-UnaXp5TMnE"
+    }
+   ]
   }
  ],
  "social": {
@@ -1635,7 +1669,8 @@
     "womier-sk80-black-kanagawa",
     "redragon-k521-r-keyboard",
     "aothia-black-pu-leather-desk-pad",
-    "logitech-studio-series-mouse-pad"
+    "logitech-studio-series-mouse-pad",
+    "aula-f75-pro-keyboard"
    ]
   },
   {
