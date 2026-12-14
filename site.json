@@ -1725,7 +1725,8 @@
      ],
      "good_for": "Someone who wants a fresh-then-smoky cologne for evenings out, or a gift for him.",
      "watch_for": "If you love sweet vanilla scents, this isn't that.",
-     "icon": "gift"
+     "icon": "gift",
+     "video": "https://youtube.com/shorts/zQZsFAWDCi0"
     }
    ]
   },
@@ -1754,7 +1755,39 @@
      ],
      "good_for": "Anyone whose wrist ends up on the hard desk edge while using a mouse.",
      "watch_for": "The rest moves with the pad, so set it where your wrist lands. Check size and base material on the listing.",
-     "icon": "mouse"
+     "icon": "mouse",
+     "video": "https://youtube.com/shorts/xI6_jv4pl5o"
+    }
+   ]
+  },
+  {
+   "slug": "mzoo-luxury-sleep-mask",
+   "title": "MZOO Luxury Sleep Mask: Deep Cups for the Night Owl's Partner",
+   "short": "MZOO Luxury Sleep Mask",
+   "intro": "They said \"one more chapter\" and you're up at five. The MZOO Luxury Sleep Mask is a contoured black mask that helps block the reading light, with two deep eye cups that leave room for your lashes so you can blink. The catch: how it fits around your nose matters.",
+   "what_to_look_for": [
+    "Check the fit around your nose. That's where light gets in on any contoured mask.",
+    "The deep cups sit around your eyes instead of pressing on them, so there's room to blink.",
+    "The link is for the black version (A-black). Other colors are sold too, so check the color on the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "MZOO Luxury Sleep Mask (A-black)",
+     "slug": "mzoo-luxury-sleep-mask",
+     "badge": "Deep eye cups",
+     "url": "https://www.amazon.com/dp/B07KC5DWCC?tag=wesellfab01-20",
+     "asin": "B07KC5DWCC",
+     "summary": "A contoured black sleep mask with two deep eye cups and a curved nose notch, made to help block light.",
+     "specs": [
+      "Contoured mask with two deep eye cups",
+      "Room for lashes, so you can blink",
+      "Curved nose notch",
+      "Black (A-black)"
+     ],
+     "good_for": "Sleeping next to someone who reads with the lamp on, naps, and travel.",
+     "watch_for": "How it fits around your nose matters. Check the fit before you judge it.",
+     "icon": "gift",
+     "video": "https://youtube.com/shorts/T58fHqRFW0M"
     }
    ]
   }
@@ -1847,7 +1880,8 @@
     "oxo-manual-or-smooth-edge",
     "bella-slim-toaster-counter-fit",
     "lisen-adjustable-phone-stand",
-    "paulas-choice-2-bha-exfoliant"
+    "paulas-choice-2-bha-exfoliant",
+    "mzoo-luxury-sleep-mask"
    ]
   },
   {
