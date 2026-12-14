@@ -1728,6 +1728,35 @@
      "icon": "gift"
     }
    ]
+  },
+  {
+   "slug": "eoocoo-wrist-rest-mouse-pad",
+   "title": "EooCoo Wrist-Rest Mouse Pad: The Rest Is Built In",
+   "short": "EooCoo wrist-rest mouse pad",
+   "intro": "Where does your wrist land when you use a mouse? This black EooCoo mouse pad has a raised, cushioned rest along the front edge, so your wrist sits on the cushion instead of the bare desk. Pad and rest are one piece. The catch: the rest moves with the pad, so set it where your wrist actually lands.",
+   "what_to_look_for": [
+    "Slide the pad until your wrist lands on the rest during a normal mouse sweep. The rest moves with the pad, so placement is everything.",
+    "Sellers list different sizes and base materials for this pad. Check the size and base on the listing before you order.",
+    "It's a compact pad with a rest, not a desk mat. A wide, low-sensitivity mouse swing can run off the edge."
+   ],
+   "products": [
+    {
+     "name": "EooCoo Black Wrist-Rest Mouse Pad",
+     "slug": "eoocoo-wrist-rest-pad",
+     "badge": "Rest built in",
+     "url": "https://www.amazon.com/dp/B085XRMSTT?tag=wesellfab01-20",
+     "asin": "B085XRMSTT",
+     "summary": "A black mouse pad with a raised, cushioned wrist rest along the front edge, all in one piece.",
+     "specs": [
+      "Raised, cushioned wrist rest on the front edge",
+      "Pad and rest in one piece",
+      "Black cloth surface"
+     ],
+     "good_for": "Anyone whose wrist ends up on the hard desk edge while using a mouse.",
+     "watch_for": "The rest moves with the pad, so set it where your wrist lands. Check size and base material on the listing.",
+     "icon": "mouse"
+    }
+   ]
   }
  ],
  "social": {
@@ -1801,7 +1830,8 @@
     "aothia-black-pu-leather-desk-pad",
     "logitech-studio-series-mouse-pad",
     "aula-f75-pro-keyboard",
-    "divoom-ditoo-retro-speaker"
+    "divoom-ditoo-retro-speaker",
+    "eoocoo-wrist-rest-mouse-pad"
    ]
   },
   {
