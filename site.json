@@ -1790,6 +1790,40 @@
      "video": "https://youtube.com/shorts/T58fHqRFW0M"
     }
    ]
+  },
+  {
+   "slug": "bladehawks-extended-rgb-mouse-pad",
+   "title": "BladeHawks Extended RGB Mouse Pad: Room for the Keyboard and the Mouse",
+   "short": "BladeHawks Extended RGB Mouse Pad",
+   "intro": "Keyboard and mouse fighting for one tiny pad? The BladeHawks extended pad is 31.5 x 12 inches, so both fit on one mat. A lit edge runs around it, one button cycles the lighting or turns it off, and it sits on a non-slip rubber base. The catch: it runs off USB, so it needs a free port.",
+   "what_to_look_for": [
+    "Measure your desk first. At 31.5 x 12 inches it's built to sit under a full keyboard and a mouse.",
+    "The lighting is powered over USB and needs no driver. Plan for a free USB port and where the cable runs.",
+    "One button on the edge switches the lighting mode and brightness, or turns it off.",
+    "The link is for the black 31.5 x 12 in version. Check the size and color on the listing before you order."
+   ],
+   "products": [
+    {
+     "name": "BladeHawks Extended RGB Gaming Mouse Pad (31.5 x 12 in, Black)",
+     "slug": "bladehawks-extended-rgb-mouse-pad",
+     "badge": "Fits keyboard + mouse",
+     "url": "https://www.amazon.com/dp/B07L4BGL3D?tag=wesellfab01-20",
+     "asin": "B07L4BGL3D",
+     "summary": "An extended black cloth mouse pad with a lit RGB edge, one control button and a non-slip rubber base.",
+     "specs": [
+      "31.5 x 12 in extended size",
+      "RGB lit edge: dynamic and static color modes",
+      "One button for mode, brightness and off",
+      "USB powered, no driver",
+      "Micro-textured cloth surface",
+      "Non-slip rubber base"
+     ],
+     "good_for": "Desks where the keyboard and mouse should share one mat, and setups that want a lit edge.",
+     "watch_for": "It runs off USB, so it takes a port and a cable. Check the size and color on the listing.",
+     "icon": "mouse",
+     "video": "https://youtube.com/shorts/N42LSqmbc5c"
+    }
+   ]
   }
  ],
  "social": {
@@ -1864,7 +1898,8 @@
     "logitech-studio-series-mouse-pad",
     "aula-f75-pro-keyboard",
     "divoom-ditoo-retro-speaker",
-    "eoocoo-wrist-rest-mouse-pad"
+    "eoocoo-wrist-rest-mouse-pad",
+    "bladehawks-extended-rgb-mouse-pad"
    ]
   },
   {
