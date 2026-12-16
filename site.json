@@ -1824,6 +1824,39 @@
      "video": "https://youtube.com/shorts/N42LSqmbc5c"
     }
    ]
+  },
+  {
+   "slug": "quntis-monitor-light-bar",
+   "title": "Quntis Monitor Light Bar: Lights the Desk, Not the Screen",
+   "short": "Quntis Monitor Light Bar",
+   "intro": "Late night at the desk, and your eyes are done? The Quntis ScreenLinear light bar clips onto the top of your monitor and aims its light down at the desk and keyboard, with no glare on the screen. One button turns on auto-dimming, and brightness and warmth both adjust. The catch: Quntis lists it for 17 to 27 inch monitors, so measure yours first.",
+   "what_to_look_for": [
+    "Check your screen: Quntis lists this bar for flat or curved (1000R) monitors from 17 to 27 inches, with a top edge 0.12 to 3.15 inches thick.",
+    "It clips onto the monitor, so it takes no desk space, and its asymmetric optics aim the light at the desk instead of the screen.",
+    "Auto-dimming adjusts the brightness to the room; brightness and color temperature are both stepless.",
+    "It's USB powered over the included Type-C cable, from your computer, a phone charger or a power bank."
+   ],
+   "products": [
+    {
+     "name": "Quntis ScreenLinear Monitor Light Bar (Focus 40 cm, Black)",
+     "slug": "quntis-monitor-light-bar",
+     "badge": "No screen glare",
+     "url": "https://www.amazon.com/dp/B08DKQ3JG1?tag=wesellfab01-20",
+     "asin": "B08DKQ3JG1",
+     "summary": "A black LED light bar that clips onto the top of your monitor and lights the desk without glare on the screen.",
+     "specs": [
+      "Clips onto monitors 17 to 27 in (flat or 1000R curved)",
+      "Asymmetric optics: light on the desk, no screen glare",
+      "Auto-dimming button",
+      "Stepless brightness (10-100%) and color temperature",
+      "CRI above 95, 80 LEDs",
+      "USB powered, 6.5 ft Type-C cable"
+     ],
+     "good_for": "Late-night work or gaming desks that need light on the keyboard without washing out the screen.",
+     "watch_for": "Quntis lists it for 17 to 27 inch monitors. Bigger or ultrawide screens need a larger model. It also needs a USB port or charger.",
+     "icon": "light"
+    }
+   ]
   }
  ],
  "social": {
@@ -1899,7 +1932,8 @@
     "aula-f75-pro-keyboard",
     "divoom-ditoo-retro-speaker",
     "eoocoo-wrist-rest-mouse-pad",
-    "bladehawks-extended-rgb-mouse-pad"
+    "bladehawks-extended-rgb-mouse-pad",
+    "quntis-monitor-light-bar"
    ]
   },
   {
