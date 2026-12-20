@@ -1858,6 +1858,70 @@
      "video": "https://youtube.com/shorts/XXVCoTBCIyM"
     }
    ]
+  },
+  {
+   "slug": "gifts-for-him-who-wants-nothing",
+   "title": "Gifts for the Guy Who Says He Wants Nothing",
+   "short": "Gifts for him",
+   "intro": "Three easy gift picks for the guy who says he wants nothing: a Carhartt A18 watch cap, DUDE Wipes XL flushable wipes and a heated shiatsu back massager. The catch: the massager is electric and corded, not cordless, so it needs an outlet.",
+   "what_to_look_for": [
+    "Beanie: the Carhartt A18 is a ribbed-knit watch cap sold in one size, with the Carhartt label on the cuff. Check the color on the listing before you order.",
+    "Wipes: this DUDE Wipes pack is three packs of 48 extra-large wipes (144 count), made with aloe, chamomile extract and vitamin E, and tested to flushability specifications.",
+    "Massager: VIKTOR JURGEN lists deep-kneading shiatsu for neck, shoulders and back, with heat and a 15-minute timer. It is electric, not cordless."
+   ],
+   "products": [
+    {
+     "name": "Carhartt Men's A18 Watch Cap Beanie (Navy)",
+     "slug": "carhartt-a18-watch-cap-beanie",
+     "badge": "Ribbed knit",
+     "url": "https://www.amazon.com/dp/B002G9UDYG?tag=wesellfab01-20",
+     "asin": "B002G9UDYG",
+     "summary": "A ribbed-knit watch cap with the Carhartt label on the cuff, sold in one size.",
+     "specs": [
+      "Ribbed knit watch cap",
+      "One size",
+      "Carhartt label on the cuff"
+     ],
+     "good_for": "A warm, no-fuss gift for someone who works or walks outside.",
+     "watch_for": "Check the color on the listing before you order.",
+     "icon": "gift"
+    },
+    {
+     "name": "DUDE Wipes XL Flushable Wipes, Mint Chill (3 pack, 144 count)",
+     "slug": "dude-wipes-xl-mint-3-pack",
+     "badge": "Flushable",
+     "url": "https://www.amazon.com/dp/B07TFLFCH9?tag=wesellfab01-20",
+     "asin": "B07TFLFCH9",
+     "summary": "Extra-large flushable wipes with a refreshing mint scent, in a three-pack.",
+     "specs": [
+      "3 packs of 48 wipes (144 count)",
+      "Aloe, chamomile extract and vitamin E",
+      "Plastic-free, plant-sourced fibers",
+      "Independently tested to flushability specifications"
+     ],
+     "good_for": "A practical stocking stuffer that gets used.",
+     "watch_for": "Flushable wipes still belong in the toilet only, never in a drain.",
+     "icon": "gift"
+    },
+    {
+     "name": "VIKTOR JURGEN Shiatsu Heated Back Massager",
+     "slug": "viktor-jurgen-shiatsu-heated-massager",
+     "badge": "Heated shiatsu",
+     "url": "https://www.amazon.com/dp/B087DYPFBZ?tag=wesellfab01-20",
+     "asin": "B087DYPFBZ",
+     "summary": "A shiatsu kneading pillow with heat for the neck, shoulders and back.",
+     "specs": [
+      "Deep-kneading shiatsu with heat",
+      "Targets neck, shoulders, back and legs",
+      "15-minute timed session",
+      "Bi-directional massage, reverses every minute",
+      "12.59 x 8.26 x 4.7 in"
+     ],
+     "good_for": "Someone who sits all day or hauls things around.",
+     "watch_for": "Electric and corded, not cordless. Plan for an outlet.",
+     "icon": "gift"
+    }
+   ]
   }
  ],
  "social": {
@@ -1899,7 +1963,8 @@
     "black-friday-2026",
     "black-friday-prime",
     "little-elf-wrapping-paper-cutter",
-    "ludilo-snowflake-window-clings"
+    "ludilo-snowflake-window-clings",
+    "gifts-for-him-who-wants-nothing"
    ]
   },
   {
