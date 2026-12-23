@@ -3,7 +3,7 @@
  "tagline": "Honest picks. Perfectly level. Shop, garage and home gear checked against the maker's specs, with the catch spelled out before you buy.",
  "base_url": "https://levelpicks.com",
  "amazon_tag": "wesellfab01-20",
- "updated": "December 11, 2026",
+ "updated": "December 23, 2026",
  "guides": [
   {
    "slug": "black-friday-2026",
@@ -2175,6 +2175,112 @@
      "video": "https://youtube.com/shorts/B_9v7yhB1Ow"
     }
    ]
+  },
+  {
+   "slug": "pulidiki-car-cleaning-gel",
+   "title": "PULIDIKI Cleaning Gel: Crumbs Your Vacuum Can't Reach",
+   "short": "Car cleaning gel",
+   "updated": "December 23, 2026",
+   "intro": "Crumbs in the seams by the shifter, dust in the vents, grit in the cup holders. A vacuum nozzle doesn't fit in there. This is a 160 g jar of soft gel you press in and lift out, and the dust comes with it. No water needed, and you can use it again. The catch: once the gel looks dirty, it's done, and it's time for a new jar.",
+   "what_to_look_for": [
+    "Press it in gently, then lift it out slowly in one piece.",
+    "Use it on hard surfaces with gaps: vents, consoles, cup holders and keyboards.",
+    "Turn off or unplug a keyboard or other electronics before you clean them.",
+    "Check the color of the gel before each use. When it looks dirty, replace it."
+   ],
+   "products": [
+    {
+     "name": "PULIDIKI Universal Dust Cleaning Gel (160 g)",
+     "slug": "pulidiki-car-cleaning-gel",
+     "badge": "No water needed",
+     "url": "https://www.amazon.com/dp/B081T7N948?tag=wesellfab01-20",
+     "asin": "B081T7N948",
+     "summary": "A reusable jar of soft cleaning gel that lifts dust and crumbs out of gaps.",
+     "specs": [
+      "160 g jar",
+      "No water needed",
+      "Reusable until it looks dirty",
+      "For vents, consoles, cup holders and keyboards"
+     ],
+     "good_for": "Cars, desks and keyboards with gaps a vacuum or cloth can't get into.",
+     "watch_for": "It isn't forever. Once the gel looks dirty, it's time for a new jar.",
+     "icon": "car",
+     "image": "media/products/pulidiki-car-cleaning-gel.jpg",
+     "image_full": true,
+     "image_caption": "AI visual"
+    }
+   ]
+  },
+  {
+   "slug": "sinophant-high-waisted-leggings",
+   "title": "SINOPHANT High-Waisted Leggings: Pockets, Capri or Full Length",
+   "short": "High-waisted leggings",
+   "updated": "December 23, 2026",
+   "intro": "Soft, high-waisted leggings with a side pocket that fits a phone, sold in a long list of colors and in capri or full length. They're an affordable pair to fill out a workout drawer. The catch: sizes start at a combined small-medium and run up to 4X, so check the size chart before you order.",
+   "what_to_look_for": [
+    "Open the size chart first. Sizes start at a combined S-M and run up to 4X.",
+    "Choose capri or full length. The same listing has both.",
+    "Pick the color on the listing itself, since screens and AI visuals can shift a shade."
+   ],
+   "products": [
+    {
+     "name": "SINOPHANT High-Waisted Leggings with Pockets",
+     "slug": "sinophant-high-waisted-leggings",
+     "badge": "Side pockets",
+     "url": "https://www.amazon.com/dp/B0DLG2B4HN?tag=wesellfab01-20",
+     "asin": "B0DLG2B4HN",
+     "summary": "Buttery-soft, high-waisted yoga leggings with pockets, in lots of colors.",
+     "specs": [
+      "High waist",
+      "Side pockets",
+      "Capri or full length",
+      "Sizes S-M to 4X",
+      "Lots of colors, including red, dark teal, orange, lime and white"
+     ],
+     "good_for": "Yoga, walks and everyday wear when you want a pocket for your phone.",
+     "watch_for": "Sizes start at a combined small-medium, so check the size chart before you order.",
+     "icon": "gift",
+     "image": "media/products/sinophant-high-waisted-leggings.jpg",
+     "image_full": true,
+     "image_caption": "AI visual"
+    }
+   ]
+  },
+  {
+   "slug": "everfoams-memory-foam-slippers",
+   "title": "EverFoams Fuzzy Slippers: Memory Foam You Can Machine Wash",
+   "short": "Fuzzy slippers",
+   "updated": "December 23, 2026",
+   "intro": "Cold floors are easier with these by the bed. EverFoams slippers are fuzzy plush outside with memory foam under your feet and an anti-slip sole, and they go in the washing machine. They come in cream, pink, tan, grey and black. The catch: sizes come in pairs, like 5-6, so check the size chart if you're in between.",
+   "what_to_look_for": [
+    "Sizes come in pairs, from 5-6 up to 11-12. Check the chart if you're in between.",
+    "Follow the care label when you wash them.",
+    "Pick the color on the listing: cream, pink, tan, grey or black."
+   ],
+   "products": [
+    {
+     "name": "EverFoams Women's Fuzzy Memory Foam Slippers",
+     "slug": "everfoams-memory-foam-slippers",
+     "badge": "Machine washable",
+     "url": "https://www.amazon.com/dp/B0BYNYWKC7?tag=wesellfab01-20",
+     "asin": "B0BYNYWKC7",
+     "summary": "Fuzzy slip-on slippers with memory foam, an anti-slip sole and a machine-washable build.",
+     "specs": [
+      "Memory foam footbed",
+      "Fuzzy plush upper",
+      "Anti-slip sole",
+      "Machine washable",
+      "Women's sizes 5-6 to 11-12",
+      "Cream, pink, tan, grey or black"
+     ],
+     "good_for": "Cold mornings on wood or tile floors, and an easy gift.",
+     "watch_for": "Sizes come in pairs, like 5-6, so check the size chart if you're in between.",
+     "icon": "gift",
+     "image": "media/products/everfoams-memory-foam-slippers.jpg",
+     "image_full": true,
+     "image_caption": "AI visual"
+    }
+   ]
   }
  ],
  "social": {
@@ -2232,7 +2338,8 @@
     "vibelite-magnetic-pickup-light",
     "thosaf-screw-extractor-set",
     "cerakote-headlight-restoration-kit",
-    "jump-start-a-car-by-yourself"
+    "jump-start-a-car-by-yourself",
+    "pulidiki-car-cleaning-gel"
    ]
   },
   {
@@ -2272,7 +2379,9 @@
     "lisen-adjustable-phone-stand",
     "paulas-choice-2-bha-exfoliant",
     "mzoo-luxury-sleep-mask",
-    "vanity-finds-that-earn-the-space"
+    "vanity-finds-that-earn-the-space",
+    "sinophant-high-waisted-leggings",
+    "everfoams-memory-foam-slippers"
    ]
   },
   {
