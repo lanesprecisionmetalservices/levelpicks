@@ -5,7 +5,8 @@ Add a product:  append an object to a guide's "products" list in site.json.
                 Needs name, badge, url (or search), summary, specs, good_for, watch_for.
                 Optional: asin, icon, featured (1 = first on the homepage), hands_on (true once
                 you've filmed it), video (YouTube or TikTok link), image (your own photo, put
-                the file in ./media and write "media/<file>").
+                the file in ./media and write "media/<file>"), image_full (true for a scene that
+                should fill the tile), image_caption (use "AI visual" on any AI picture).
 Add a guide:    append an object to "guides" and add its slug to a category in "categories".
 Add a book:     append to "books" (status "coming_soon" or "available" with a "url").
 Then run:       python3 build.py
@@ -179,8 +180,11 @@ def art(p, up, size=""):
     photo = ""
     caption = ""
     if src:
-        photo = (f'<img class="product-photo" src="{e(src)}" alt="{e(p["name"])}" '
-                 'loading="lazy" decoding="async" onerror="this.hidden=true">')
+        cls = "product-photo full" if p.get("image_full") else "product-photo"
+        # the big picture on a product page is the first thing seen, so it never waits
+        load = 'fetchpriority="high" decoding="sync"' if size == "xl" else 'loading="lazy" decoding="async"'
+        photo = (f'<img class="{cls}" src="{e(src)}" alt="{e(p["name"])}" '
+                 f'{load} onerror="this.hidden=true">')
         if p.get("image_caption"):
             caption = f'<span class="photo-caption">{e(p["image_caption"])}</span>'
     return f'<div class="art {size}" style="--c:{c}">{fallback}{photo}{caption}{stamp}</div>'
@@ -1016,7 +1020,7 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
   background:radial-gradient(circle at 50% 60%,color-mix(in srgb,var(--c) 30%,transparent),transparent 62%),linear-gradient(160deg,#121b31,#0a1020);border:1px solid color-mix(in srgb,var(--c) 22%,transparent)}
 .art::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(circle,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle,#000,transparent 75%)}
 .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.art img.product-photo{background:#fff;object-fit:contain;padding:4%;box-sizing:border-box}.art img[hidden]{display:none}.photo-caption{position:absolute;bottom:6px;right:6px;padding:3px 8px;border-radius:6px;background:#101420;color:#fff;font-size:11px}
+.art img.product-photo{background:#fff;object-fit:contain;padding:4%;box-sizing:border-box}.art img.product-photo.full{object-fit:cover;padding:0;background:none}.art img[hidden]{display:none}.photo-caption{position:absolute;bottom:6px;right:6px;padding:3px 8px;border-radius:6px;background:#101420;color:#fff;font-size:11px}
 .art-ring{position:absolute;width:56%;aspect-ratio:1;border-radius:50%;border:1px dashed color-mix(in srgb,var(--c) 45%,transparent);animation:spin 40s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .art-i{position:relative;width:38%;height:38%;stroke-width:1.2;filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c) 60%,transparent));transition:transform .5s var(--ease)}
@@ -1224,7 +1228,7 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .spot,.pp-grid,.guide-link{grid-template-columns:1fr}
   .pp-art{position:static}
-  .pp-art .art.xl{aspect-ratio:16/7}
+  .pp-art .art.xl{aspect-ratio:16/7}.pp-art .art.xl:has(.product-photo){aspect-ratio:3/2}
   .pp-art .art.xl .art-i{width:26%;height:auto;aspect-ratio:1}
   .pp-art .art.xl .art-ring{width:36%}
   .pick{grid-template-columns:1fr}
@@ -1244,7 +1248,7 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
   .card h3{font-size:15px}.card-badge{font-size:15px}.card-sum{display:none}
   .card-cta{flex-direction:column;align-items:stretch}.card-cta .btn{width:100%}.card-cta .lnk{justify-content:center}
   .fit,.spec-list{grid-template-columns:1fr}
-  .pick-art{max-width:none}.pick-art .art{aspect-ratio:16/8}.pick-art .art .art-i{width:28%;height:auto;aspect-ratio:1}.pick-art .art-ring{width:40%}
+  .pick-art{max-width:none}.pick-art .art{aspect-ratio:16/8}.pick-art .art:has(.product-photo){aspect-ratio:3/2}.pick-art .art .art-i{width:28%;height:auto;aspect-ratio:1}.pick-art .art-ring{width:40%}
   .follow-in,.books-teaser,.book{grid-template-columns:1fr}
   .follow-art{display:none}
   .bt-cover{margin:0 auto}
