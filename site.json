@@ -379,7 +379,8 @@
      "featured": 3,
      "image_url": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
      "image": "media/products/noco-boost-gb40-jump-starter.jpg",
-     "image_full": true
+     "image_full": true,
+     "video": "https://youtube.com/shorts/huFFOAm7gaw"
     },
     {
      "name": "AstroAI L7 cordless tire inflator",
@@ -2012,6 +2013,7 @@
    "short": "Jump start by yourself",
    "updated": "December 22, 2026",
    "intro": "You turn the key and all you get is clicking. That often means a weak battery. With a portable jump starter you can get going without a second car. These are the steps from NOCO's manual, in order, plus how to keep the battery charged when the car sits.",
+   "video": "https://www.youtube.com/watch?v=OnVYM3xEqgE",
    "steps": {
     "title": "Jump it, step by step",
     "blurb": "Written for the NOCO Boost GB40. Read your car's owner's manual and the jump starter's manual before you start.",
