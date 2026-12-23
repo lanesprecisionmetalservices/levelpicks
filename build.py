@@ -393,6 +393,41 @@ def related(p, n=4):
 
 
 # ───────────────────────── pages ─────────────────────────
+def videos_block(up, n=14):
+    """The newest Shorts, first on the homepage. A guide joins by itself once its
+    product has a `video` link and media/shorts/<YouTube id>.jpg exists."""
+    items, seen = [], set()
+    for g in reversed(S["guides"]):
+        for p in g["products"]:
+            yt = youtube_id(p.get("video"))
+            if not yt or yt in seen or not os.path.isfile(os.path.join(ROOT, "media", "shorts", yt + ".jpg")):
+                continue
+            seen.add(yt)
+            shown = [q for q in g["products"] if youtube_id(q.get("video")) == yt]
+            if len(shown) > 1:  # a list video: send people to the whole list
+                name, href = g.get("short") or plain_title(g["title"]), f'{up}guides/{g["slug"]}/'
+                cta = f'<a class="btn sm" href="{href}">See all {len(shown)}{icon("arrow", "i sm")}</a>'
+            else:
+                # the guide's short name fits two lines; a full listing name doesn't
+                name, href = (g.get("short") if len(g["products"]) == 1 else None) or p["name"], f'{up}p/{p["_slug"]}/'
+                cta = buy_btn(p, "btn sm", True, "home-videos")
+            items.append(f"""
+    <li class="vid">
+      <a class="vid-link" href="{href}"><img src="{up}media/shorts/{yt}.jpg" alt="" width="432" height="768" {'loading="lazy" ' if len(items) > 3 else ''}decoding="async"><span>{e(name)}</span></a>
+      {cta}
+    </li>""")
+    if not items:
+        return ""
+    return f"""
+<section class="sect vids" id="videos">
+  <h2 class="h2">From the videos</h2>
+  <p class="sect-blurb">Saw it in a Short? It's here, newest first.</p>
+  <ul class="vid-row">{''.join(items[:n])}
+  </ul>
+  <p class="disc">{e(DISCLOSURE)}</p>
+</section>"""
+
+
 def home():
     up = ""
     feats = sorted([p for p in PRODUCTS if p.get("featured")], key=lambda p: p["featured"])[:8]
@@ -436,6 +471,7 @@ def home():
     <div class="big-vial"><span class="bv-line l"></span><span class="bv-line r"></span><span class="bv-bubble"></span></div>
   </div>
 </section>
+{videos_block(up)}
 
 <section class="sect" id="categories">
   <h2 class="h2">Shop by category</h2>
@@ -1346,6 +1382,29 @@ body::after{display:none}
   .card-cta .lnk{justify-content:center}
   .hh-art{height:150px}
   .pick{padding:30px 0}
+}
+
+/* from the videos: the Shorts' own thumbnails, no card around them. Swipes on phones. */
+.vids .h2{margin-bottom:6px}
+.vid-row{list-style:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:28px 16px;margin-top:22px}
+.vid{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.vid-link{display:block;width:100%;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;line-height:1.35}
+.vid-link img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:18px;margin-bottom:10px;background:var(--bg3);transition:transform .3s var(--ease)}
+.vid-link:hover img{transform:translateY(-4px)}
+.vid-link span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+.vid .btn{margin-top:auto}
+@media (max-width:1060px){
+  .vid-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--pad);margin-inline:calc(var(--pad) * -1);padding:4px var(--pad) 40px;margin-bottom:-26px;scrollbar-width:none}
+  .vid-row::-webkit-scrollbar{display:none}
+  .vid{flex:0 0 156px;scroll-snap-align:start}
+}
+@media (max-width:620px){
+  /* phones: keep the hero short so the newest videos show on the first screen */
+  .home-hero{padding-top:26px}
+  .home-hero .hh-art,.home-hero .lnk.big,.home-hero .quiet{display:none}
+  .home-hero .cta-row{margin-top:22px}
+  .home-hero + .vids{margin-top:30px}
+  .vids .vid-row{margin-top:16px}
 }
 """
 
