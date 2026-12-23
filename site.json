@@ -377,7 +377,9 @@
      "asin": "B015TKUPIC",
      "icon": "bolt",
      "featured": 3,
-     "image_url": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg"
+     "image_url": "https://m.media-amazon.com/images/I/71hJgp07X1L._AC_SL1500_.jpg",
+     "image": "media/products/noco-boost-gb40-jump-starter.jpg",
+     "image_full": true
     },
     {
      "name": "AstroAI L7 cordless tire inflator",
@@ -2003,6 +2005,103 @@
      "image": "media/products/cerakote-headlight-restoration-kit.jpg"
     }
    ]
+  },
+  {
+   "slug": "jump-start-a-car-by-yourself",
+   "title": "Car Just Clicks: How to Jump Start It by Yourself",
+   "short": "Jump start by yourself",
+   "updated": "December 22, 2026",
+   "intro": "You turn the key and all you get is clicking. That often means a weak battery. With a portable jump starter you can get going without a second car. These are the steps from NOCO's manual, in order, plus how to keep the battery charged when the car sits.",
+   "steps": {
+    "title": "Jump it, step by step",
+    "blurb": "Written for the NOCO Boost GB40. Read your car's owner's manual and the jump starter's manual before you start.",
+    "items": [
+     {
+      "t": "Check the battery",
+      "d": "It has to be a 12-volt lead-acid battery. If it's cracked, leaking or frozen, stop there. Some cars have their own jump points, so check the owner's manual. Put on eye protection, then turn off the lights, radio and heater.",
+      "image": "media/steps/jump-1-check.jpg",
+      "alt": "Drawing of a 12-volt lead-acid car battery with a plus post on the left and a minus post on the right"
+     },
+     {
+      "t": "Red clamp on plus",
+      "d": "Clamp the red one to the positive post, the one marked with a plus.",
+      "image": "media/steps/jump-2-red.jpg",
+      "alt": "Drawing of the red clamp on the battery's plus post"
+     },
+     {
+      "t": "Black clamp on minus",
+      "d": "Clamp the black one to the negative post, or to the vehicle chassis. Keep it off fuel lines and thin sheet metal.",
+      "image": "media/steps/jump-3-black.jpg",
+      "alt": "Drawing of the red clamp on the plus post and the black clamp on the minus post"
+     },
+     {
+      "t": "Plug in, then press power",
+      "d": "Plug the clamps into the GB40 first, then press the power button.",
+      "image": "media/steps/jump-4-power.jpg",
+      "alt": "NOCO Boost GB40 with its power button circled"
+     },
+     {
+      "t": "Wait for the white light, then start the car",
+      "d": "A white Boost light means it's ready. Now start the car.",
+      "image": "media/steps/jump-5-white-light.jpg",
+      "alt": "The GB40's white Boost light, circled"
+     },
+     {
+      "t": "Black off first, then red",
+      "d": "Once the engine is running, take the clamps off in the reverse order: black first, then red.",
+      "image": "media/steps/jump-6-black-off.jpg",
+      "alt": "Drawing of the clamps coming off, black first and red second"
+     }
+    ],
+    "trouble_title": "If it doesn't start",
+    "trouble": [
+     [
+      "Red error light",
+      "A solid red light means the clamps are backwards. Switch them and the white light should come on."
+     ],
+     [
+      "No white light",
+      "Check your clamps. The battery may also be below 2 volts. There is a manual override, but it turns off the spark and reverse-polarity protection. If you aren't sure, get help instead."
+     ],
+     [
+      "White light, no start",
+      "Wait 20 to 30 seconds and try again. Stop at five tries in 15 minutes, then let the GB40 rest for 15 more."
+     ]
+    ]
+   },
+   "what_to_look_for": [
+    "A jump starter only works if it's charged. Charge the GB40 fully before you need it, about 3 hours on a 2-amp USB charger.",
+    "Match the engine size. The GB40 is rated for gas engines up to 6.0 liters and diesels up to 3.0 liters.",
+    "NOCO lists storage from -4 to 122°F and charging from 32 to 104°F, so don't leave it in a baking-hot car, and charge it indoors in winter.",
+    "A jump doesn't fix the battery. If yours is more than three years old, have it tested.",
+    "Cold makes it worse. AAA says a car battery loses about 35% of its strength at 32°F and about 60% at 0°F."
+   ],
+   "products": [
+    {
+     "ref": "noco-boost-gb40-jump-starter"
+    },
+    {
+     "name": "NOCO GENIUS1 1-amp battery charger and maintainer",
+     "slug": "noco-genius1-battery-maintainer",
+     "badge": "Car sits for weeks",
+     "url": "https://www.amazon.com/dp/B07W46BX31?tag=wesellfab01-20",
+     "asin": "B07W46BX31",
+     "summary": "A 1-amp plug-in charger that keeps a good battery topped up while the car sits.",
+     "specs": [
+      "1 amp, for 6-volt and 12-volt batteries",
+      "Modes for standard 12V, AGM, lithium and 6V",
+      "Charges batteries up to 30 Ah, maintains any size",
+      "Red clamp first, then black, and the wall outlet last",
+      "Cable is just under 9 ft"
+     ],
+     "good_for": "Cars, bikes and mowers that sit for weeks at a time.",
+     "watch_for": "It's slow, and many car batteries are bigger than 30 Ah, so it isn't a quick fix for a dead one. Keep it dry and near an outlet.",
+     "icon": "bolt",
+     "image": "media/products/noco-genius1-charger.jpg",
+     "image_full": true,
+     "image_caption": "Drawing"
+    }
+   ]
   }
  ],
  "social": {
@@ -2059,7 +2158,8 @@
     "garage-stocking-stuffers",
     "vibelite-magnetic-pickup-light",
     "thosaf-screw-extractor-set",
-    "cerakote-headlight-restoration-kit"
+    "cerakote-headlight-restoration-kit",
+    "jump-start-a-car-by-yourself"
    ]
   },
   {

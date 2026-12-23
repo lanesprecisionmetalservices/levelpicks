@@ -8,6 +8,10 @@ Add a product:  append an object to a guide's "products" list in site.json.
                 the file in ./media and write "media/<file>"), image_full (true for a scene that
                 should fill the tile), image_caption (use "AI visual" on any AI picture).
 Add a guide:    append an object to "guides" and add its slug to a category in "categories".
+                Optional: steps (numbered how-to with pictures), video (YouTube link),
+                updated (this guide's own date).
+                To reuse a product from another guide, write {"ref": "<its page slug>"} so it
+                keeps one page.
 Add a book:     append to "books" (status "coming_soon" or "available" with a "url").
 Then run:       python3 build.py
 
@@ -68,6 +72,8 @@ PRODUCTS = []  # every product once, with its guide and category
 _seen = set()
 for g in S["guides"]:
     for p in g["products"]:
+        if p.get("ref"):
+            continue
         base = p.get("slug") or slugify(p["name"])
         slug, k = base, 2
         while slug in _seen:
@@ -75,6 +81,9 @@ for g in S["guides"]:
         _seen.add(slug)
         p["_slug"], p["_guide"], p["_cat"] = slug, g, CAT_OF[g["slug"]]
         PRODUCTS.append(p)
+_by_slug = {p["_slug"]: p for p in PRODUCTS}
+for g in S["guides"]:
+    g["products"] = [_by_slug[p["ref"]] if p.get("ref") else p for p in g["products"]]
 N_PRODUCTS, N_GUIDES = len(PRODUCTS), len(S["guides"])
 
 
@@ -542,6 +551,39 @@ def compare_table(g):
 </section>"""
 
 
+def steps_block(g, up):
+    """A numbered how-to with a picture per step, then what to do when it goes wrong."""
+    s = g.get("steps")
+    if not s:
+        return ""
+    items = "".join(f"""
+    <li class="step rv"><div><h3>{e(i['t'])}</h3><p>{e(i['d'])}</p></div>
+      <img src="{up}{e(i['image'])}" alt="{e(i['alt'])}" width="1200" height="900" loading="lazy" decoding="async"></li>""" for i in s["items"])
+    trouble = "".join(f'<div class="how-i"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in s.get("trouble", []))
+    return f"""
+<section class="sect block" id="steps">
+  <h2 class="sec">{e(s['title'])}</h2>
+  <p class="sect-blurb">{e(s['blurb'])}</p>
+  <ol class="steps">{items}
+  </ol>
+</section>""" + (f"""
+<section class="sect how rv" id="trouble">
+  <h2 class="sec">{e(s['trouble_title'])}</h2>
+  <div class="how-row">{trouble}</div>
+</section>""" if trouble else "")
+
+
+def guide_video(g):
+    yt = youtube_id(g.get("video"))
+    if not yt:
+        return ""
+    return f"""
+<section class="sect block video rv">
+  <h2 class="sec">Watch it first</h2>
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/{yt}" title="{e(plain_title(g['title']))} video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+</section>"""
+
+
 def guide_page(g):
     up = "../../"
     c = CAT_OF[g["slug"]]
@@ -580,12 +622,14 @@ def guide_page(g):
     body = f"""
 <section class="hero" style="--c:{c['color']}">
   {crumbs([("Home", up), ("Guides", up + "guides/"), (g.get("short") or plain_title(g["title"]), None)])}
-  <div class="meta"><span class="cat-pill">{icon(c['icon'], 'i sm')}{e(c['name'])}</span>{plural(n, "pick")} · Updated {e(S["updated"])}</div>
+  <div class="meta"><span class="cat-pill">{icon(c['icon'], 'i sm')}{e(c['name'])}</span>{plural(n, "pick")} · Updated {e(g.get("updated") or S["updated"])}</div>
   <h1>{styled_title(g["title"])}</h1>
   <p class="lede">{e(g["intro"])}</p>
   <p class="disc">{e(DISCLOSURE)}</p>
 </section>
 {'<section class="sect block quick rv" aria-label="Quick picks"><h2 class="sec">Quick <em>picks</em></h2><div class="qps">' + quick + '</div></section>' if n > 1 else ''}
+{guide_video(g)}
+{steps_block(g, up)}
 {compare_table(g)}
 <section class="picks">{''.join(cards)}</section>
 <section class="sect block look rv">
@@ -1154,6 +1198,12 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
 .good{box-shadow:inset 3px 0 0 var(--lime)}.watch{box-shadow:inset 3px 0 0 var(--peach)}
 .pick .cta-row{margin-top:22px}
 .checks{list-style:none;display:grid;gap:12px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:clamp(36px,5vw,64px);margin-top:clamp(24px,3vw,40px)}
+.step{counter-increment:s;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.step h3{font-size:clamp(20px,2vw,26px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.step h3::before{content:counter(s) ". ";color:var(--amber)}
+.step p{max-width:46ch;color:var(--ink2)}
+.step img{display:block;width:100%;height:auto;border-radius:20px}
 .checks li{display:flex;gap:14px;font-size:16px;line-height:1.55;color:var(--ink2)}
 .checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:rgba(155,225,93,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239be15d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat;border:1px solid rgba(155,225,93,.45)}
 .minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -1220,6 +1270,7 @@ h1 em{display:block;margin-top:.1em;font-size:.88em;line-height:1.08}
 
 @media (max-width:1060px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){
+  .step{grid-template-columns:1fr;gap:16px}
   .links,.search-btn span{display:none}
   .bar-r{margin-left:auto}.menu{display:block}
   .home-hero{grid-template-columns:1fr}
