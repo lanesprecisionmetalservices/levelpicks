@@ -2207,7 +2207,8 @@
      "icon": "car",
      "image": "media/products/pulidiki-car-cleaning-gel.jpg",
      "image_full": true,
-     "image_caption": "AI visual"
+     "image_caption": "AI visual",
+     "video": "https://youtube.com/shorts/mIUQ1GNaJiM"
     }
    ]
   },
@@ -2242,7 +2243,8 @@
      "icon": "gift",
      "image": "media/products/sinophant-high-waisted-leggings.jpg",
      "image_full": true,
-     "image_caption": "AI visual"
+     "image_caption": "AI visual",
+     "video": "https://youtube.com/shorts/9hiKt8vexQI"
     }
    ]
   },
@@ -2278,7 +2280,8 @@
      "icon": "gift",
      "image": "media/products/everfoams-memory-foam-slippers.jpg",
      "image_full": true,
-     "image_caption": "AI visual"
+     "image_caption": "AI visual",
+     "video": "https://youtube.com/shorts/O-AScIUAEhk"
     }
    ]
   }
