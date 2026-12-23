@@ -2104,6 +2104,74 @@
      "image_caption": "Drawing"
     }
    ]
+  },
+  {
+   "slug": "vanity-finds-that-earn-the-space",
+   "title": "3 Vanity Finds That Earn the Space",
+   "short": "Vanity finds",
+   "updated": "December 23, 2026",
+   "intro": "Clear off your vanity and keep three things: medicube Zero Pore Pads, a Salt & Stone Black Rose & Oud deodorant and a TYMO curling iron that wraps your hair for you. The catch: the pads use exfoliating acids, so go easy at first and wear sunscreen.",
+   "what_to_look_for": [
+    "Pads: each one is pre-soaked with an AHA (lactic acid) and a BHA (salicylic acid). Start slowly, wear sunscreen, and don't stack them with other strong acids.",
+    "Deodorant: aluminum-free means it's a deodorant, not an antiperspirant. It helps with odor, but it won't stop sweat. Check that the listing says Black Rose & Oud, since the line has other scents.",
+    "Curler: this is the 1 inch gold model with a cord. TYMO sells other automatic curlers, so check the size and color before you order."
+   ],
+   "products": [
+    {
+     "name": "medicube Zero Pore Pad 2.0 (70 pads)",
+     "slug": "medicube-zero-pore-pad-2",
+     "badge": "Pre-soaked",
+     "url": "https://www.amazon.com/dp/B09V7Z4TJG?tag=wesellfab01-20",
+     "asin": "B09V7Z4TJG",
+     "summary": "Pre-soaked, dual-textured face pads with two exfoliating acids, so there's nothing to measure.",
+     "specs": [
+      "70 pre-soaked pads",
+      "AHA (lactic acid) and BHA (salicylic acid)",
+      "Dual-textured: two different sides",
+      "155 g / 5.46 oz"
+     ],
+     "good_for": "Anyone who wants an exfoliating step without bottles or cotton rounds.",
+     "watch_for": "Go easy at first and wear sunscreen. Skip them on irritated skin.",
+     "icon": "gift",
+     "image": "media/products/medicube-zero-pore-pad-2.jpg"
+    },
+    {
+     "name": "Salt & Stone Black Rose & Oud Deodorant (2.6 oz)",
+     "slug": "salt-and-stone-black-rose-oud-deodorant",
+     "badge": "Aluminum-free",
+     "url": "https://www.amazon.com/dp/B082N3DZLP?tag=wesellfab01-20",
+     "asin": "B082N3DZLP",
+     "summary": "An aluminum-free solid stick in a black rose and oud scent.",
+     "specs": [
+      "Aluminum-free",
+      "Black Rose & Oud scent",
+      "Solid stick",
+      "2.6 oz / 75 g"
+     ],
+     "good_for": "Someone who wants an aluminum-free stick that smells more like a fragrance.",
+     "watch_for": "It's a deodorant, not an antiperspirant, so it won't stop sweat.",
+     "icon": "gift",
+     "image": "media/products/salt-and-stone-black-rose-oud-deodorant.jpg"
+    },
+    {
+     "name": "TYMO Automatic Curling Iron (1 inch, Gold)",
+     "slug": "tymo-automatic-curling-iron-gold",
+     "badge": "Wraps for you",
+     "url": "https://www.amazon.com/dp/B0DPZLWX8J?tag=wesellfab01-20",
+     "asin": "B0DPZLWX8J",
+     "summary": "A curling iron with a ceramic barrel that turns at the press of a button and wraps the hair for you.",
+     "specs": [
+      "Automatic rotating barrel",
+      "Ceramic barrel, 1 inch",
+      "Dual voltage",
+      "Corded"
+     ],
+     "good_for": "Anyone who finds a regular curling wand awkward to wrap.",
+     "watch_for": "It has a cord, so plan on an outlet near the mirror. Use small, tangle-free sections.",
+     "icon": "gift",
+     "image": "media/products/tymo-automatic-curling-iron-gold.jpg"
+    }
+   ]
   }
  ],
  "social": {
@@ -2200,7 +2268,8 @@
     "bella-slim-toaster-counter-fit",
     "lisen-adjustable-phone-stand",
     "paulas-choice-2-bha-exfoliant",
-    "mzoo-luxury-sleep-mask"
+    "mzoo-luxury-sleep-mask",
+    "vanity-finds-that-earn-the-space"
    ]
   },
   {
