@@ -1967,6 +1967,41 @@
      "image": "media/products/viktor-jurgen-shiatsu-heated-massager.jpg"
     }
    ]
+  },
+  {
+   "slug": "cerakote-headlight-restoration-kit",
+   "title": "Cerakote Headlight Restoration Kit: Clear Cloudy Headlights by Hand",
+   "short": "Cerakote headlight kit",
+   "intro": "Headlights gone cloudy or yellow? Before you price new ones, the Cerakote Ceramic Headlight Restoration Kit works by hand in three steps: wipe off the oxidation, wet sand with two grits, then wipe on one ceramic coat. No power tools, and one kit does two headlights. The catch: the lens has to be completely dry before the ceramic coat, and the coating needs at least 60 minutes to dry before you drive or it gets wet.",
+   "what_to_look_for": [
+    "Work in the shade, and have water and clean, dry towels ready. Those aren't in the kit.",
+    "Wet sand with the 2000 grit disc first, then the 3000. The lens looks frosted after sanding, and that's normal.",
+    "Dry the lens completely before the ceramic wipe, then apply one coat in one direction.",
+    "Give the coating at least 60 minutes to dry before you drive or it gets wet.",
+    "The wipes are marked highly flammable, so keep them away from heat and flame."
+   ],
+   "products": [
+    {
+     "name": "Cerakote Ceramic Headlight Restoration Kit",
+     "slug": "cerakote-headlight-restoration-kit",
+     "badge": "3 steps, by hand",
+     "url": "https://www.amazon.com/dp/B084RQKLV8?tag=wesellfab01-20",
+     "asin": "B084RQKLV8",
+     "summary": "A three-step kit that cleans, wet sands and ceramic coats two cloudy headlights by hand.",
+     "specs": [
+      "3 steps, no power tools",
+      "One kit does 2 headlights",
+      "8 oxidation remover wipes (Step 1)",
+      "Foam sanding grip with 4 discs: two 2000 grit, two 3000 grit",
+      "2 ceramic coating wipes (Step 3)",
+      "Limited lifetime warranty for the original buyer, with receipt"
+     ],
+     "good_for": "Older cars and trucks with hazy or yellowed plastic headlights.",
+     "watch_for": "The lens must be completely dry before the ceramic coat. Then wait at least 60 minutes before driving or getting it wet.",
+     "icon": "light",
+     "image": "media/products/cerakote-headlight-restoration-kit.jpg"
+    }
+   ]
   }
  ],
  "social": {
@@ -2022,7 +2057,8 @@
     "car-emergency-kit",
     "garage-stocking-stuffers",
     "vibelite-magnetic-pickup-light",
-    "thosaf-screw-extractor-set"
+    "thosaf-screw-extractor-set",
+    "cerakote-headlight-restoration-kit"
    ]
   },
   {
